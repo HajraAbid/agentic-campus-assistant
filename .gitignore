@@ -1,0 +1,27 @@
+# --- secrets -------------------------------------------------------------
+.env
+
+# --- virtual environments ------------------------------------------------
+.venv/
+venv/
+
+# --- python --------------------------------------------------------------
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# --- editors -------------------------------------------------------------
+.idea/
+.vscode/
+
+# --- source PDFs ---------------------------------------------------------
+# Downloaded publications are not redistributed here; the extracted text in
+# data/raw/ is committed so the corpus and the index can be rebuilt.
+data/raw/_source_pdfs/
+
+# --- os ------------------------------------------------------------------
+.DS_Store
+Thumbs.db
+
+# --- packaging -----------------------------------------------------------
+*.zip

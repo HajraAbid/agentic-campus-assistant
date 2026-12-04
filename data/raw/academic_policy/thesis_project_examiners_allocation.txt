@@ -1,0 +1,255 @@
+# SOURCE: MS_HandBook_2026.pdf — section 9. Thesis/ Project Examiners Allocation (from page 49)
+
+41
+ 
+1.4. Process for Change of Supervisor 
+A student may request the MSRC for the change of supervisor with 
+reasons and justification. The MSRC solicits comments of the present 
+supervisor and the proposed supervisor (in writing) and forwards its 
+recommendation to the HoS /HoD for final approval. The student is 
+allowed to work on the same topic only if the current supervisor agrees 
+to it. Otherwise, the student has to register with a new topic in Thesis/ 
+Project 1 just like a fresh MS Thesis/ Project1 student. The supervisor 
+change request form (see Appendix B) is submitted for the above-
+stated purposes. 
+1.5. Process for Change of Examiners 
+The request for changing an examiner is submitted by a supervisor to 
+MSRC. The MSRC may accept the change request if it is satisfied with 
+the justification. However, the supervisors cannot recommend the 
+examiners. The examiners are allocated considering the topic 
+relevance, faculty of the same program, and examination load of the 
+examiners. In case a faculty member leaves the job, new examiners 
+are allocated by the MSRC. 
+2. Thesis/ Project Examiners Allocation 
+Thesis/ Project examiners (for internal evaluations) are allocated by 
+the concerned MSRC. Supervisors have no role in this allocation. A 
+thesis/ project examiner is decided considering the match of thesis 
+topic with examiner’s specialties. In case, multiple faculty members 
+can be assigned a thesis/ project, the MSRC selects the faculty 
+member from the same program (e.g., an MSRC of CS program will 
+select a faculty member from the CS department as a priority). In an 
+examination committee of a thesis/ project, at least one examiner 
+must be a Ph.D. faculty member. 
+ 
+ 
+3. Thesis/ Project Examination Process 
+In this section, the overall examination processes for Thesis/ Project 1 
+and Thesis/ Project 2 are discussed. 
+Figure 2 gives an overview of Thesis/ Project 1 process, while figure 3 
+gives the overview of Thesis/ Project 2 process. 
+ 
+ 
+ 
+ 
+
+42
+ 
+The details of the examination processes are as follows: 
+3.1. Thesis/ Project 1 – Proposal Idea and Scope Approval 
+As the concerned MSRC finalizes the examiners’ allocation (see 
+Section 5) in the 2nd week of the semester, the examination committee 
+(i.e., supervisor, examiner-1, and examiner-2) along with the student, 
+are informed about it. The examination committee is asked to 
+conduct the proposal evaluations during the 3rd-4th week of semester. 
+For the proposal evaluation, the examiners will evaluate the proposal 
+report submitted by the student, and if the examiners deem it 
+necessary, the student will be required to prepare a presentation of 7 
+to 10 minutes (followed by a Q&A session), which mainly focuses on 
+the introduction, motivation, and idea. The supervisor and both the 
+examiners will evaluate the proposal by filling the Proposal approval 
+form (see Appendix C). The idea is accepted “as it is” or accepted with 
+“minor/ major changes”. The students will be assigned 10% of thesis/ 
+project 1 marks based on the proposal and presentation (Supervisor = 
+5%, Jury 5%). Student is expected to make all the necessary changes 
+for the next examination milestone such as the Thesis/ Project 1 
+evaluation. For that, the comments and related response document 
+(by the student) should be submitted with the Thesis/ Project 1 final 
+document. 
+3.2. Thesis/ Project 1 Mid Evaluations 
+The students are required to submit a thesis/ project 1 midterm 
+evaluation to the supervisor between the 7th-10th weeks of the 
+semester. The method of the evaluation is up to the individual 
+supervisors. Based on this evaluation, students will be assigned 20% of 
+thesis/ project 1 marks. 
+3.3. Thesis/ Project 1 Final Evaluation 
+This section discusses the final evaluation of thesis/ project 1. 
+43
+ 
+The details of the examination processes are as follows: 
+3.1. Thesis/ Project 1 – Proposal Idea and Scope Approval 
+As the concerned MSRC finalizes the examiners’ allocation (see 
+Section 5) in the 2nd week of the semester, the examination committee 
+(i.e., supervisor, examiner-1, and examiner-2) along with the student, 
+are informed about it. The examination committee is asked to 
+conduct the proposal evaluations during the 3rd-4th week of semester. 
+For the proposal evaluation, the examiners will evaluate the proposal 
+report submitted by the student, and if the examiners deem it 
+necessary, the student will be required to prepare a presentation of 7 
+to 10 minutes (followed by a Q&A session), which mainly focuses on 
+the introduction, motivation, and idea. The supervisor and both the 
+examiners will evaluate the proposal by filling the Proposal approval 
+form (see Appendix C). The idea is accepted “as it is” or accepted with 
+“minor/ major changes”. The students will be assigned 10% of thesis/ 
+project 1 marks based on the proposal and presentation (Supervisor = 
+5%, Jury 5%). Student is expected to make all the necessary changes 
+for the next examination milestone such as the Thesis/ Project 1 
+evaluation. For that, the comments and related response document 
+(by the student) should be submitted with the Thesis/ Project 1 final 
+document. 
+3.2. Thesis/ Project 1 Mid Evaluations 
+The students are required to submit a thesis/ project 1 midterm 
+evaluation to the supervisor between the 7th-10th weeks of the 
+semester. The method of the evaluation is up to the individual 
+supervisors. Based on this evaluation, students will be assigned 20% of 
+thesis/ project 1 marks. 
+3.3. Thesis/ Project 1 Final Evaluation 
+This section discusses the final evaluation of thesis/ project 1. 
+ 
+a) Thesis/Project 1 Report Submission: The students are required 
+to submit the final reports (as per the MS Thesis/ Project 1 
+template) at the start of the 14th week of semester. 
+b) Thesis/ Project 1 Evaluation: The supervisors manage and 
+convene a meeting (during the 14th—15th week of semester) 
+with the concerned examiners to evaluate students’ 
+presentations. The supervisor and examiners submit their 
+evaluations using the presentation evaluation form (see 
+Appendix C). The presentation’s evaluation has a 20% weight 
+of the overall grade of Thesis/ Project 1. 
+c) Thesis/ Project1 Report Evaluation: The reports are evaluated 
+by the concerned supervisor and the examiners on the given 
+evaluation form (see Appendix C). The report evaluation 
+contributes to 50% of Thesis/ Project 1 weight. The report 
+evaluation weights are as follows: Supervisor’s weight = 25%, 
+examiner-1’s weight = 12.5%, and examiner-2’s weight = 12.5%. 
+The final grades are finalized and disseminated by the concerned 
+MSRC along with the review comments. An ‘F’ grade is awarded in 
+Thesis/ Project 1 in any of the following cases (as determined by both 
+the examiners and supervisor): 
+• If the problem is not clear or the problem is not scientifically 
+correct; 
+• The literature review is insufficient or missing; 
+• The student is largely not able to explain the related works 
+he/she has cited; 
+• The student fails to appear in the final defense as scheduled 
+by the department. However, genuine cases may be handled 
+as per Final Exam Retake Rule. 
+44
+ 
+d) Submission of Revised Thesis/ Project 1 and Response 
+Document: The students are required to address all the 
+comments and suggestions of the examiners. The revised 
+version of Thesis/ Project 1 along with the review response 
+document (see Appendix C) should be submitted by students 
+within one week after receiving the Thesis/ Project 1 
+comments. The revised Thesis/ Project 1 report and response 
+document is shared with the concerned examiners for 
+information. The supervisor and MSRC shall ensure that 
+plagiarized content is not included in the formal Thesis/ 
+Project 1 report. 
+e) Results Compilation and Conflict Resolution: The final result of 
+MS Thesis/ Project 1 is compiled by the concerned MSRC. In 
+case of a conflict, whose handling is not described in the 
+handbook, the HoS / HoD forms and heads an Arbitration 
+Committee. 
+The overall marks distribution for thesis/ project 1 is given in Table 8. 
+Table 8: Marks distribution for Thesis/ Project 1. 
+ Supervisor Jury Total 
+Proposal 5 5 10 
+Midterm evaluation 20 - 20 
+Final Presentation (20) 10 10 70 
+Final Report (50) 25 25 
+Total 60 40 100 
+3.4. MS Thesis/ Project 2 Midterm evaluation 
+The students are required to submit a thesis/ project 2 midterm 
+evaluation in the 7th-9th week of the semester to their supervisors. 
+45
+ 
+d) Submission of Revised Thesis/ Project 1 and Response 
+Document: The students are required to address all the 
+comments and suggestions of the examiners. The revised 
+version of Thesis/ Project 1 along with the review response 
+document (see Appendix C) should be submitted by students 
+within one week after receiving the Thesis/ Project 1 
+comments. The revised Thesis/ Project 1 report and response 
+document is shared with the concerned examiners for 
+information. The supervisor and MSRC shall ensure that 
+plagiarized content is not included in the formal Thesis/ 
+Project 1 report. 
+e) Results Compilation and Conflict Resolution: The final result of 
+MS Thesis/ Project 1 is compiled by the concerned MSRC. In 
+case of a conflict, whose handling is not described in the 
+handbook, the HoS / HoD forms and heads an Arbitration 
+Committee. 
+The overall marks distribution for thesis/ project 1 is given in Table 8. 
+Table 8: Marks distribution for Thesis/ Project 1. 
+ Supervisor Jury Total 
+Proposal 5 5 10 
+Midterm evaluation 20 - 20 
+Final Presentation (20) 10 10 70 
+Final Report (50) 25 25 
+Total 60 40 100 
+3.4. MS Thesis/ Project 2 Midterm evaluation 
+The students are required to submit a thesis/ project 2 midterm 
+evaluation in the 7th-9th week of the semester to their supervisors. 
+ 
+The method of evaluation is up to the individual supervisors. Based on 
+this evaluation, students will be assigned 20% of Thesis/ Project 2 
+marks. 
+3.5. MS Thesis/ Project 2 Final Evaluation 
+This section describes the complete process of MS Thesis/ Project 2 
+evaluation. Thesis/ Project 2 has internal and external evaluations as 
+follows: 
+a) Thesis/ Project 2 Submission (For Pre-defense feedback & 
+evaluation): The students are required to submit the final 
+report (as per template) at the start of the 14th week of 
+semester. It is the student’s responsibility that the report is free 
+from plagiarism. The similarity index and plagiarism check 
+information must be attached with the report (see Section 4). 
+The reports are disseminated by MSRC along with links of the 
+evaluation forms to the concerned supervisor and examiners. 
+b) Thesis/ Project 2 Pre-defense Evaluation: The Thesis/ Project 
+2 report is evaluated by the concerned supervisor and at least 
+two examiners. Both examiners may be internal, or one could 
+be internal, while the other one could be external. This decision 
+will be taken locally by the campus. In addition, the campus will 
+decide whether the pre-defense feedback is sought through 
+presentations or through a report. The evaluation is submitted 
+on the given Pre-Defense Examiner Review forms (see 
+Appendix C). The external examiner is nominated by the 
+supervisor, and is approved by MSRC and the HoD based on 
+relevance to the topic, experience, and research profile. For 
+MS Thesis, the same criteria will be followed that has been set 
+by HEC for the supervision of MS Thesis. For MS Projects, the 
+evaluator can be anyone that meets the criteria for MS Thesis 
+evaluation, or he/she can also be someone belonging to the 
+46
+ 
+industry. In such a case, the evaluator should have at least 10 
+years of relevant industry experience and should be in a 
+managerial position. The grading details of the internal 
+evaluation are as follows: 
+I. Recommended for Defense: The student is allowed to defend 
+the thesis/ project in the external exam; 
+II. Recommended for Defense after major revision: There are 
+changes (discussed below) recommended by the examiners or 
+the supervisor. In this case, the student has to submit the 
+revised report after incorporating the changes and/or 
+submitting a rebuttal; 
+III. Continue (CN): There are significant changes (discussed 
+below) recommended by the examiners or supervisor. In this 
+case, the student has to re-register Thesis/ Project 2 in the 
+next semester; 
+IV. Fail (F): Thesis/ Project 2 is rejected, student must repeat 
+Thesis/ Project 2. 
+For these grade options (i.e., Recommended for Defense, 
+Recommended for Defense after major revision, CN, and F) a majority 
+decision is taken into consideration. Other grade calculation 
+possibilities and conflict resolution strategies are mentioned in Section 
+6.5. 
+c) Thesis/ Project 2 Grade Interpretation: Following are general 
+guidelines and interpretation of the thesis/ project 2 internal 
+grades: 
+I. “Recommended for Defense” grade: 
+• A “Recommended for defense” evaluation means that 
+the thesis/ project is ready for external defense with 
+minor changes to the report. The minor changes and the

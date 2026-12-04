@@ -1,0 +1,252 @@
+# SOURCE: MS_HandBook_2026.pdf — section 13. APPENDIX C (from page 73)
+
+65
+ 
+APPENDIX C 
+<Campus> 
+<Department Name> 
+ (Thesis/ Project Evaluation Forms) 
+Thesis/ Project 1 - Proposal Approval Form 
+S. 
+No. Question / Comment Decision Marks 
+1 The student has effectively 
+presented what he/she wants to 
+do. 
+Yes /No 
+/Partially 
+1—10 
+2 The student was clear about the 
+idea of why he/she wants to do it? 
+Yes /No 
+/Partially 
+1—10 
+3 Decision: 
+(a) Accept 
+(b) Accept (with minor changes) 
+(c) Accept (with major changes) 
+ 
+Comments/Suggestions (Optional) 
+ 
+ 
+ 
+<Campus> 
+<Department Name> 
+Thesis/ Project 1 (Midterm) - Evaluation Form 
+S. 
+No. 
+Question / Comment Scale 
+1 The student was regular in the meetings and 
+consistently working during the semester. 
+1—10 
+2 Are you satisfied with the student's work 
+progress? 
+1—10 
+3 The student has sufficient background 
+knowledge and is well aware of the motivation of 
+the research/ project. 
+1—10 
+4 The student has done a satisfactory literature 
+review/ analysis of related work. 
+1—10 
+Overall Comments/Suggestions (Compulsory) 
+ 
+ 
+66
+ 
+<Campus> 
+<Department Name> 
+Thesis/ Project 1 (Final) - Presentation Evaluation Form 
+S. 
+No. 
+Question / Comment Scale 
+1 The topic introduction was comprehensive. 1—10 
+2 The student has presented sufficient literature 
+review/ analysis of related work and has a solid 
+knowledge of state-of-the-art. 
+1—10 
+3 The identified gap was well established and the 
+research questions/ project objectives were 
+concrete and focused. 
+1—10 
+4 The proposed approach was technically sound 
+and presented well. 
+1—10 
+5 The presentation quality was adequate and the 
+student handled questions well. 
+1—10 
+Overall Comments/Suggestions (Compulsory) 
+ 
+ 
+67
+ 
+<Campus> 
+<Department Name> 
+Thesis/ Project 1 (Final) - Presentation Evaluation Form 
+S. 
+No. 
+Question / Comment Scale 
+1 The topic introduction was comprehensive. 1—10 
+2 The student has presented sufficient literature 
+review/ analysis of related work and has a solid 
+knowledge of state-of-the-art. 
+1—10 
+3 The identified gap was well established and the 
+research questions/ project objectives were 
+concrete and focused. 
+1—10 
+4 The proposed approach was technically sound 
+and presented well. 
+1—10 
+5 The presentation quality was adequate and the 
+student handled questions well. 
+1—10 
+Overall Comments/Suggestions (Compulsory) 
+ 
+ 
+ 
+<Campus> 
+<Department Name> 
+Thesis/ Project 1 (Final) - Report Evaluation Form 
+Section Question / Comment Scale 
+To be filled 
+by Supervisor 
+only 
+The student was regular in the meetings 
+and consistently working during the 
+semester. 
+1—10 
+Are you satisfied with the student's work 
+progress? 
+1—10 
+Abstract Does the abstract highlight the main contributions of the work? 1—5 
+Introduction 
+Does the introduction clearly describe 
+the background of the domain, 
+motivation, and contributions of the 
+study? 
+1—10 
+Literature 
+Review 
+Is the literature review complete and 
+sufficient? 
+1—10 
+Has the related work comparison been 
+provided? 
+1—10 
+Research 
+Gap and 
+Is the research gap and problem 
+statement clearly defined in context with 
+the literature? 
+1—10 
+68
+ 
+Section Question / Comment Scale 
+Problem 
+Statement 
+Are the objectives and research 
+questions/ project objectives concrete 
+and focused? 
+1—10 
+Proposed 
+Solution / 
+Methodology 
+Is the contribution of the proposed 
+approach/methodology technically 
+sound? 
+1—5 
+Does the student provide the detail 
+about the solution (using a flowchart, 
+algorithm, system model, etc.)? 
+1—5 
+Timeline Is the thesis/ project timeline appropriate? 1—5 
+Report 
+Quality 
+Is the language of the document correct 
+and according to acceptable 
+international standards for a graduate 
+thesis? 
+1—5 
+Are the images, tables, and listings visible 
+and readable? 
+1—5 
+Overall Comments (Compulsory) 
+ 
+ 
+69
+ 
+Section Question / Comment Scale 
+Problem 
+Statement 
+Are the objectives and research 
+questions/ project objectives concrete 
+and focused? 
+1—10 
+Proposed 
+Solution / 
+Methodology 
+Is the contribution of the proposed 
+approach/methodology technically 
+sound? 
+1—5 
+Does the student provide the detail 
+about the solution (using a flowchart, 
+algorithm, system model, etc.)? 
+1—5 
+Timeline Is the thesis/ project timeline appropriate? 1—5 
+Report 
+Quality 
+Is the language of the document correct 
+and according to acceptable 
+international standards for a graduate 
+thesis? 
+1—5 
+Are the images, tables, and listings visible 
+and readable? 
+1—5 
+Overall Comments (Compulsory) 
+ 
+ 
+ 
+<Campus> 
+<Department Name> 
+Thesis/ Project 2 (Midterm) - Evaluation Form 
+S. 
+No. Question / Comment Scale 
+1 The student was regular in the meetings and 
+consistently working during the semester. 
+1—10 
+2 Are you satisfied with the student's work 
+progress? 
+1—10 
+3 The student has completed the implementation 
+of the proposed scheme/methodology. 
+1—10 
+4 The student is well aware of the evaluation plan of 
+the proposed scheme. 
+1—10 
+Overall Comments/Suggestions (Compulsory) 
+ 
+ 
+70
+ 
+<Campus> 
+<Department Name> 
+Thesis/ Project Pre-Defense Review Form 
+Title 
+Student’s Name 
+Supervisor’s 
+Name 
+Examiner’s 
+Name 
+Due Date 
+ 
+Supervisor’s/ Examiner’s Signature: ______________________________________________ 
+Date: _____________________________________________________________ 
+S. # Aspect Please encircle the 
+appropriate choice 
+1 Is the title appropriate for the 
+thesis/ project? Yes No Unsure 
+If not, then please suggest a suitable alternate 
+___________________________________________________________________________________ 
+___________________________________________________________________________________

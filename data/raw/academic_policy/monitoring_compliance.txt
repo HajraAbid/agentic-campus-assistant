@@ -1,0 +1,200 @@
+# SOURCE: MS_HandBook_2026.pdf — section 7. Monitoring & Compliance (from page 37)
+
+29
+ 
+2) Training Modules: Tailored training modules will be developed 
+to cater to varying levels of proficiency and specific needs, 
+providing comprehensive guidance on Generative AI 
+utilization. 
+3) Online Resources: Accessible online resources, including 
+tutorials, guides, and instructional videos, will be provided to 
+supplement in-person training and offer continuous support. 
+4) Technical Assistance: Dedicated technical support services 
+will be available to address any technical queries or issues 
+encountered during Generative AI usage, ensuring 
+uninterrupted access and optimal functionality. 
+5) Peer Learning Communities: Opportunities for faculty and 
+students to engage in peer learning communities will be 
+facilitated, fostering collaboration, knowledge sharing, and 
+best practices in Generative AI utilization. 
+11. Monitoring & Compliance 
+To uphold ethical standards and ensure adherence to policies 
+regarding the use of Generative AI tools at FAST-NUCES, robust 
+monitoring and compliance measures are implemented. Monitoring 
+procedures are systematically carried out to oversee the usage of 
+Generative AI tools among faculty and students, ensuring alignment 
+with established guidelines and regulations. Any instances of non-
+compliance are identified, and appropriate consequences are 
+enforced to address violations effectively. These consequences may 
+include disciplinary actions, such as warnings, suspension of privileges, 
+or academic penalties, aimed at reinforcing the importance of 
+responsible Generative AI utilization and upholding institutional 
+integrity. 
+ 
+ 
+12. Review & Revision 
+To maintain the relevance and effectiveness of policies governing the 
+use of Generative AI tools at FAST-NUCES, a structured approach to 
+review and revision is adopted. Regular reviews of existing policies are 
+conducted to assess their adequacy and alignment with evolving 
+technological advancements and institutional needs. Stakeholder 
+feedback, including input from faculty, students, and administrative 
+personnel, is solicited and considered during these reviews to ensure 
+inclusivity and responsiveness to diverse perspectives. Through this 
+iterative process of review and revision, FAST-NUCES aims to 
+continuously enhance its Generative AI policies, fostering a supportive 
+and adaptive framework for responsible Generative AI utilization 
+across the University community. 
+30
+ 
+Cheating in Examination/Plagiarism in 
+Assignments 
+The University adheres to strict academic guidelines. Cheating or the 
+use of unfair means in examinations is not allowed. Such cases are 
+dealt strictly with zero tolerance. Similarly, plagiarism in assignments 
+or projects is strictly prohibited and will be dealt with as per the HEC 
+guidelines. 
+ 
+31
+ 
+Cheating in Examination/Plagiarism in 
+Assignments 
+The University adheres to strict academic guidelines. Cheating or the 
+use of unfair means in examinations is not allowed. Such cases are 
+dealt strictly with zero tolerance. Similarly, plagiarism in assignments 
+or projects is strictly prohibited and will be dealt with as per the HEC 
+guidelines. 
+ 
+ 
+11. MS Thesis/ Project 
+MS Thesis/ Project-Basics 
+The thesis or project in a Master’s degree program comprises a total 
+of six credit hours that is to be taken in the final year of the degree 
+program as two separate courses, i.e., Thesis1/ Project 1 and Thesis 2/ 
+Project 2. Each one of these will be a 3-credit hour course, which 
+should be taken in a separate semester with a separate grading 
+scheme. 
+The purpose of a thesis is to enable the graduate students to apply 
+academic knowledge in a scientific way in order to investigate an 
+original research problem. A thesis allows a student to demonstrate 
+his or her analytical skills to thoroughly investigate a given research 
+problem and contribute to the field of research by devising solutions 
+following a rigorous scientific process. The MS thesis is supposed to be 
+a new idea, and the generation of new knowledge would be the 
+ultimate goal (as contribution). Generally, the work depends upon 
+some already published concepts and will lead to either 
+improvements or new techniques/solutions, etc. The only proof of 
+concept is considered enough (from an implementation point of view), 
+and a complete product may not be required at this stage. The 
+originality of ideas and contributions are the main goals. 
+The objective of the project on the other hand, is to allow the students 
+to apply the technical and management skills acquired during their 
+MS degree and develop a project of appropriate size and complexity 
+in two semesters. The projects can be from different domains and can 
+be of different types and nature. For instance, a project can be about 
+developing software to meet needs of customers and users in a 
+specific domain, or a project can be about developing a creative 
+product and solution. The MS project is an implementation of some 
+32
+ 
+ideas (not done and tested yet) but has been presented and published 
+previously. In other words, MS projects would be a unique/original 
+concept converted into products for use by its potential users. 
+The MS project is focused on implementation of an idea through a 
+proof of concept. In other words, MS projects would be a 
+unique/original concept converted into products and solution for use 
+by its potential users. The concentration in MS Project is on 
+requirement collection, design, development, and validation. The 
+complete process of product life cycle should be followed in MS 
+Projects. The ultimate goal is to train a student for real implementation 
+work related to the field. 
+Learning Outcomes of MS Thesis 
+The specific learning outcomes of the MS thesis are for the students 
+to demonstrate. These are demonstrated in table 4: 
+Table 4 – CLOs of MS Thesis 
+CLO 1. A capability to use appropriate research methodology 
+to conduct high-quality research; 
+CLO 2. Analytical skills to critically review the state-of-the-art 
+and identify literature gap; 
+CLO 3. A capability to contribute to the existing fielding of 
+knowledge by developing innovative research solutions; 
+CLO 4. An ability to express the scientific contributions in both 
+oral and written form and to defend the contributions 
+based on scientific arguments; 
+CLO 5. An ability to solve complex discipline-specific research 
+problems by developing practical solutions. 
+33
+ 
+ideas (not done and tested yet) but has been presented and published 
+previously. In other words, MS projects would be a unique/original 
+concept converted into products for use by its potential users. 
+The MS project is focused on implementation of an idea through a 
+proof of concept. In other words, MS projects would be a 
+unique/original concept converted into products and solution for use 
+by its potential users. The concentration in MS Project is on 
+requirement collection, design, development, and validation. The 
+complete process of product life cycle should be followed in MS 
+Projects. The ultimate goal is to train a student for real implementation 
+work related to the field. 
+Learning Outcomes of MS Thesis 
+The specific learning outcomes of the MS thesis are for the students 
+to demonstrate. These are demonstrated in table 4: 
+Table 4 – CLOs of MS Thesis 
+CLO 1. A capability to use appropriate research methodology 
+to conduct high-quality research; 
+CLO 2. Analytical skills to critically review the state-of-the-art 
+and identify literature gap; 
+CLO 3. A capability to contribute to the existing fielding of 
+knowledge by developing innovative research solutions; 
+CLO 4. An ability to express the scientific contributions in both 
+oral and written form and to defend the contributions 
+based on scientific arguments; 
+CLO 5. An ability to solve complex discipline-specific research 
+problems by developing practical solutions. 
+ 
+Learning Outcomes of MS Project 
+The learning outcomes of the MS project are displayed in table 5. 
+Table 5 - Learning Outcomes of MS Project 
+CLO 1. Use principles of the project management lifecycle on 
+relevant and appropriate scenarios. 
+CLO 2. Identify, inspect and construct creative and effective 
+solutions to real world problems. 
+CLO 3. Choose project management and development 
+techniques to initiate, plan, execute and evaluate a 
+project scenario. 
+CLO 4. Exhibit working knowledge of design and development 
+using modern standards, latest tools, and techniques. 
+CLO 5. Exhibits communication skills through presentations 
+and standard project documentation. 
+MS Thesis/ Project Eligibility 
+A student is eligible to register in MS Thesis/ Project 1 provided that 
+the student: 
+i. Has earned at least 15 credit hours with a minimum CGPA of 
+2.50. 
+ii. Has passed the Research Methodologies (or equivalent) 
+course. 
+iii. Is not on warning at the time of registration. 
+34
+ 
+A student is eligible to register in MS Thesis/ Project 2 after completing 
+the requirements of MS Thesis/ Project 1 (i.e., passing MS Thesis/ 
+Project 1 course). 
+Timeline 
+An MS thesis/ project can be registered at the start of Spring or Fall 
+semesters. Considering the semester plan, students are strongly 
+encouraged to meet their potential supervisor before the beginning of 
+the semester and explore areas of research. The following tentative 
+timelines are followed for various activities related to Thesis/ Project 
+1 (table 6) and Thesis/ Project 2 (table 7): 
+Table 6 – Thesis-1/ Project-1 Timeline 
+Thesis/ Project 1 – Activities Plan and Tentative Timeline 
+Registration At the start of Spring and Fall 
+semesters 
+Add/ Drop week 2nd week of semester 
+Examiners Allocation 2nd week of semester 
+Proposal Idea and Scope 
+approval 
+3rd week of semester 
+Midterm evaluation 7th to 10th week 
+Report Submission 14th -15th week of the semester 
+(Day-1 of 14th week)

@@ -1,0 +1,207 @@
+# SOURCE: MS_HandBook_2026.pdf — section 14. Part 14 (pp. 79-84) (from page 79)
+
+71
+ 
+<Campus> 
+<Department Name> 
+Thesis/ Project Pre-Defense Review Form 
+Title 
+Student’s Name 
+Supervisor’s 
+Name 
+Examiner’s 
+Name 
+Due Date 
+ 
+Supervisor’s/ Examiner’s Signature: ______________________________________________ 
+Date: _____________________________________________________________ 
+S. # Aspect Please encircle the 
+appropriate choice 
+1 Is the title appropriate for the 
+thesis/ project? Yes No Unsure 
+If not, then please suggest a suitable alternate 
+___________________________________________________________________________________ 
+___________________________________________________________________________________ 
+ 
+ 
+S. # Aspect Please encircle the 
+appropriate choice 
+2 
+Is the abstract clear and 
+concise and highlight the 
+main contributions 
+Yes No Unsure 
+Please provide detailed comments 
+Comments: 
+___________________________________________________________________________________ 
+___________________________________________________________________________________ 
+ 
+3 
+Does the Introduction clearly 
+describe the motivation and 
+research contributions/ 
+project objectives? 
+Yes No Unsure 
+Please provide detailed comments with specifics such as 
+references the student needs to lookup 
+Comments:_________________________________________________________________________ 
+___________________________________________________________________________________ 
+___________________________________________________________________________________ 
+ 
+4 
+Does the literature review 
+clearly identify the research 
+gap and highlights the 
+Yes No Unsure 
+72
+ 
+S. # Aspect Please encircle the 
+appropriate choice 
+differences with the thesis/ 
+project 
+Please identify any problem areas 
+ 
+Comments:___________________ ______________________________________________________ 
+__________________________________________________________________________________ 
+____________________________________________________________________ 
+ 
+5 
+Does the research content 
+contain enough scientific rigor 
+for a graduate level thesis/ 
+project? 
+Yes No Unsure 
+Please provide the necessary comments 
+ 
+Comments:__________________________________________________________________________ 
+___________________________________________________________________________________ 
+___________________________________________________________________________________ 
+ 
+6 Is the evaluation of the work technically sound? Yes No Unsure 
+73
+ 
+S. # Aspect Please encircle the 
+appropriate choice 
+differences with the thesis/ 
+project 
+Please identify any problem areas 
+ 
+Comments:___________________ ______________________________________________________ 
+__________________________________________________________________________________ 
+____________________________________________________________________ 
+ 
+5 
+Does the research content 
+contain enough scientific rigor 
+for a graduate level thesis/ 
+project? 
+Yes No Unsure 
+Please provide the necessary comments 
+ 
+Comments:__________________________________________________________________________ 
+___________________________________________________________________________________ 
+___________________________________________________________________________________ 
+ 
+6 Is the evaluation of the work technically sound? Yes No Unsure 
+ 
+S. # Aspect Please encircle the 
+appropriate choice 
+Please suggest additional references, that you are aware of, to 
+the student 
+___________________________________________________________________________________ 
+___________________________________________________________________________________ 
+___________________________________________________________________________________ 
+ 
+7 Is the overall organization of 
+the thesis/ project 
+satisfactory? 
+Yes No Unsure 
+Please suggest desired changes 
+ 
+Comments:__________________________________________________________________________ 
+___________________________________________________________________________________ 
+___________________________________________________________________________________ 
+ 
+8 Is the English (spelling, grammar, usage) satisfactory? Yes No Unsure 
+Please give specific recommendations 
+ 
+Comments:__________________________________________________________________________ 
+74
+ 
+S. # Aspect Please encircle the 
+appropriate choice 
+___________________________________________________________________________________ 
+___________________________________________________________________________________ 
+Comments for the student and supervisor 
+Comments for the MS Research Committee (not to be shared 
+with supervisor or student) 
+Please specify (tick) one of the following: 
+ 
+Recommended for Defense 
+ Recommended for Defense after major revisions 
+ Needs significant work and/or changes (CN) 
+ Not recommended for Defense (F) 
+75
+ 
+S. # Aspect Please encircle the 
+appropriate choice 
+___________________________________________________________________________________ 
+___________________________________________________________________________________ 
+Comments for the student and supervisor 
+Comments for the MS Research Committee (not to be shared 
+with supervisor or student) 
+Please specify (tick) one of the following: 
+ 
+Recommended for Defense 
+ Recommended for Defense after major revisions 
+ Needs significant work and/or changes (CN) 
+ Not recommended for Defense (F) 
+ 
+<Campus> 
+<Department Name> 
+Thesis/ Project - Review Response Templates 
+Dear MSRC, <Program Name> 
+I would like to forward my sincere thanks to my supervisor (<Name of 
+Supervisor>) and examiners (<Examiner-1> and <Examiner-2>) for the 
+detailed and valuable suggestions, which had significantly contributed 
+to the improvements in the <thesis/ project> report. 
+I have carefully revised the thesis/ project and provided the relevant 
+responses to the concerns raised by the supervisor and examiners. I 
+am also grateful to the MSRC <Program Name> for facilitating the MS 
+thesis/ project examinations. I declare that this thesis/ project report 
+is my original work and the contents presented in the thesis/ project 
+have not been published, except for the cited information. 
+ Thank you. 
+ 
+ Sincerely, 
+ <Student Name & Reg. No.> <Signature> 
+ Thesis or Project Title: < Title> 
+ Supervisor: <Supervisor Name> <Signature> 
+ 
+ 
+ 
+76
+ 
+Sample Comments and Responses 
+Comment No. 01: 
+In the subsection System architecture of FusionCL, you have 
+described the global architecture in few paragraphs. I suggest 
+including an algorithm rather than a discussion to describe the 
+solution formally. 
+Response No. 01: 
+We agree with this very useful suggestion of the examiners that will 
+enhance the quality of the thesis. In the revised thesis report, we 
+have now described the solution formally. In this regard, a new 
+section named Kernel Fusion Algorithm has been added (Section 
+3.4, Page 23) in the revised thesis report. 
+Comment No. 02: 
+ 
+ 
+ 
+ 
+ 
+Response No. 02: 
+We agree with the examiners’ observation that machine learning 
+algorithms are time-consuming. We have now included the training 
+and testing time-related data of the employed machine learning 
+algorithms in Section 5.2 of the revised thesis report (see Table 3,

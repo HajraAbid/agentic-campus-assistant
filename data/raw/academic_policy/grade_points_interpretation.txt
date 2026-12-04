@@ -1,0 +1,261 @@
+# SOURCE: MS_HandBook_2026.pdf — section 4. Grade Points Interpretation (from page 19)
+
+11
+ 
+The following letter grades are common to all degree programs 
+(table 3): 
+Table 3 – Grades and Interpretation 
+Grade Points Interpretation 
+CN - Continuing Research 
+F 0.00 Fail 
+FA 0.00 Fail (attendance shortage) 
+I - Incomplete 
+W - Withdrawn 
+S - Satisfactory 
+U - Unsatisfactory 
+CN, I, and W grades are not used in computing SGPA or the CGPA. 
+• “W” will appear as a grade in the transcript like any other 
+grade. 
+• “I” will appear as a temporary grade in the transcript subject 
+to change to the grade awarded. Grade “I” shall automatically 
+convert to an “F” grade before the end of the next semester. 
+• Repeat courses will be indicated on the transcript together 
+with the repeat count. 
+8. Examinations and Assessments 
+MS studies are based on a semester system consisting of a mid-exam 
+and a final exam. Depending upon the course assessment plan, other 
+ 
+tools for assessments such as quizzes, assignments and projects are 
+also used. Distribution between sessional marks and final marks may 
+vary for each course. 
+Missed Examination 
+A student is expected to appear in the exam as per the announced 
+schedule. However, in extreme cases retake of missed exam me be 
+conducted. Such cases are decided by a campus-level committee as 
+per the University guidelines. 
+ 
+12
+ 
+9. Policy on Retake Examination 
+Retake examination application may be considered in the following 
+cases: 
+Issue Description Documents Required 
+Marriage Self or Sibling Wedding Card and 
+Marriage Certificate 
+Severe Illness Hospitalization 
+(Self/Immediate Family 
+Member) 
+Hospitalization 
+Certificate and 
+Hospital Bill 
+Death Immediate Family 
+Member 
+Certificate 
+High Fever / 
+Diarrhea 
+Asthma 
+Self Medical Certificate 
+Severe Injury Injury leading to 
+disruption in capability 
+to appear for the exam 
+Supporting 
+Documents and 
+Medical Reports 
+ISSB 
+Examination / 
+Iqama Renewal 
+Actual dates must 
+collide with the 
+examination date. 
+Documentary Proof 
+Any religious 
+festival/ event 
+with fixed dates 
+Hajj Travel documents or 
+other related 
+information 
+13
+ 
+9. Policy on Retake Examination 
+Retake examination application may be considered in the following 
+cases: 
+Issue Description Documents Required 
+Marriage Self or Sibling Wedding Card and 
+Marriage Certificate 
+Severe Illness Hospitalization 
+(Self/Immediate Family 
+Member) 
+Hospitalization 
+Certificate and 
+Hospital Bill 
+Death Immediate Family 
+Member 
+Certificate 
+High Fever / 
+Diarrhea 
+Asthma 
+Self Medical Certificate 
+Severe Injury Injury leading to 
+disruption in capability 
+to appear for the exam 
+Supporting 
+Documents and 
+Medical Reports 
+ISSB 
+Examination / 
+Iqama Renewal 
+Actual dates must 
+collide with the 
+examination date. 
+Documentary Proof 
+Any religious 
+festival/ event 
+with fixed dates 
+Hajj Travel documents or 
+other related 
+information 
+ 
+Retake examination applications will not be considered in the 
+following cases: 
+1. Habitual Applicants. An applicant 
+with more than 5 requests of retake in 
+his or her academic career; 
+5. Students 
+suffering from 
+minor Injuries; 
+2. Applications with incomplete 
+documents; 
+6. Marriage of 
+cousins; and 
+3. Students suffering from Coughs and 
+Colds; 
+7. Other cases not 
+covered in the 
+table above 
+4. Religious events with flexible dates 
+(such as Umrah, Aitekaf leave); 
+ 
+Notes: 
+1. All applications along with 
+supporting documents must be 
+submitted within the specified 
+timeframe on Flex; 
+3. Immediate 
+Family Member 
+includes Sibling, 
+Parent, and 
+Grand Parents; 
+2. A student travelling during exams 
+due to a valid reason may be 
+facilitated by conducting the same 
+exam at the remote campus on the 
+same day and time of the exam at 
+the base campus. (Exam paper shall 
+be sent through email to the 
+4. If in doubt the 
+student 
+must contact 
+the office 
+before the 
+academic 
+exam. Extra 
+time may be 
+14
+ 
+concerned HoD at the remote 
+campus); 
+allowed to 
+facilitate a 
+student who 
+has a medical 
+condition; and 
+ 5. Above are just 
+the guidelines. 
+Final decision 
+rests with the 
+Campus 
+Committee and 
+the Campus 
+Director. 
+ 
+ 
+15
+ 
+concerned HoD at the remote 
+campus); 
+allowed to 
+facilitate a 
+student who 
+has a medical 
+condition; and 
+ 5. Above are just 
+the guidelines. 
+Final decision 
+rests with the 
+Campus 
+Committee and 
+the Campus 
+Director. 
+ 
+ 
+ 
+10. Policy on Generative 
+AI Based Tools 
+Introduction 
+In today's rapidly evolving landscape of higher education, the 
+integration of advanced technology, particularly Generative Artificial 
+Intelligence (AI), holds significant transformative potential. This 
+document examines the application, implications, and management 
+of Generative AI at National University of Computing and Emerging 
+Sciences (FAST-NUCES), emphasizing its role in enhancing both 
+academic and administrative functions while upholding academic 
+integrity and fostering innovation. Educational institutions have 
+recently witnessed a paradigm shift through the integration of digital 
+technology to enhance teaching and learning experiences. AI 
+systems, particularly Generative AI, have played a central role in this 
+transformation, offering personalized support through intelligent 
+tutoring and recommendation systems. Despite its benefits, the rapid 
+adoption of Generative AI raises concerns regarding academic 
+integrity, necessitating educators to explore effective integration 
+strategies. This policy focuses on incorporating Generative AI into 
+teaching and learning at FAST-NUCES, aiming to provide guidelines 
+for its responsible and effective use to enrich the educational 
+experience while maintaining integrity. 
+Generative AI, a subset of artificial intelligence (AI), empowers 
+machines to autonomously create new content ranging from text to 
+images. It offers tools such as ChatGPT, Bard, DALL-E, and Stable 
+Diffusion, which have sparked significant interest and 
+experimentation among students and instructors alike within 
+academic settings. While these tools offer tremendous potential for 
+enhancing creativity, productivity, and personalized experiences, they 
+16
+ 
+also present inherent risks, including concerns related to data privacy, 
+ethical implications, and the potential bypassing of key learning 
+objectives. 
+To optimize the advantages of Generative AI while minimizing 
+associated risks, it is imperative to establish precise objectives. These 
+objectives should clearly state what the University aims to achieve by 
+using Generative AI in teaching and learning along with what the 
+University expects to achieve by implementing it. By setting these 
+objectives, FAST-NUCES can make sure that its use of Generative AI 
+aligns with its educational mission and promotes responsible and 
+effective use across the campuses. 
+2. Objectives 
+1) The University will support students and faculty in becoming 
+AI-literate, leading to improved understanding and proficiency 
+in using Generative AI tools, thereby enhancing academic and 
+professional skills. 
+2) Faculty should be equipped to support students in effectively 
+and appropriately using Generative AI tools in their learning 
+experience, resulting in increased student competence and 
+confidence, which leads to better learning outcomes. 
+3) The University will adapt teaching and assessment to 
+incorporate the ethical use of Generative AI and support equal 
+access, ensuring more inclusive and equitable educational 
+experiences while maintaining academic integrity. 
+4) The University will ensure academic rigor and integrity are 
+upheld, preserving high academic standards and credibility, 
+even with the integration of AI tools, by implementing 
+comprehensive guidelines. 
+5) The University will work collaboratively to share best practices

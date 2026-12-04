@@ -1,0 +1,77 @@
+# SOURCE: Student_Handbook_2026.pdf — section 11. Part 11 (pp. 61-64) (from page 61)
+
+53
+ 
+ 
+ensuring accuracy and integrity of information is paramount, 
+requiring meticulous maintenance and retention of official 
+records in accordance with established protocols. Attention must 
+also be given to metadata considerations, as there's a distinction 
+between directly inputting data into a Generative AI system and 
+uploading a file, which may contain unseen metadata. 
+Documents created using AI may be subject to open records 
+laws and record retention requirements, emphasizing the need 
+for compliance with data retention policies and procedures of 
+the University. 
+10. Training and Support 
+To ensure faculty and students at FAST-NUCES are equipped 
+with the necessary knowledge and support for effective 
+utilization of Generative AI tools, comprehensive training and 
+technical assistance are provided. Workshops, training modules, 
+and online resources are available to cater to varying proficiency 
+levels and specific needs, offering guidance on Generative AI 
+application. Additionally, dedicated technical support services 
+ensure prompt resolution of any issues encountered during 
+usage. Peer learning communities further facilitate collaboration 
+and knowledge sharing among users. 
+1) Workshops: FAST-NUCES will organize workshops 
+specifically designed to educate faculty and students on 
+the usage and application of Generative AI tools. 
+2) Training Modules: Tailored training modules will be 
+developed to cater to varying levels of proficiency and 
+specific needs, providing comprehensive guidance on 
+Generative AI utilization. 
+3) Online Resources: Accessible online resources, including 
+tutorials, guides, and instructional videos, will be provided 
+to supplement in-person training and offer continuous 
+ 
+ 
+support. 
+4) Technical Assistance: Dedicated technical support 
+services will be available to address any technical queries 
+or issues encountered during Generative AI usage, 
+ensuring uninterrupted access and optimal functionality. 
+5) Peer Learning Communities: Opportunities for faculty 
+and students to engage in peer learning communities will 
+be facilitated, fostering collaboration, knowledge sharing, 
+and best practices in Generative AI utilization. 
+11. Monitoring and Compliance 
+To uphold ethical standards and ensure adherence to policies 
+regarding the use of Generative AI tools at FAST-NUCES, robust 
+monitoring and compliance measures are implemented. 
+Monitoring procedures are systematically carried out to oversee 
+the usage of Generative AI tools among faculty and students, 
+ensuring alignment with established guidelines and regulations. 
+Any instances of non-compliance are identified, and appropriate 
+consequences are enforced to address violations effectively. 
+These consequences may include disciplinary actions, such as 
+warnings, suspension of privileges, or academic penalties, aimed 
+at reinforcing the importance of responsible Generative AI 
+utilization and upholding institutional integrity. 
+12. Review and Revision 
+To maintain the relevance and effectiveness of policies 
+governing the use of Generative AI tools at FAST-NUCES, a 
+structured approach to review and revision is adopted. Regular 
+reviews of existing policies are conducted to assess their 
+adequacy and alignment with evolving technological 
+advancements and institutional needs. Stakeholder feedback, 
+including input from faculty, students, and administrative 
+personnel, is solicited and considered during these reviews to 
+54
+ 
+ 
+ensure inclusivity and responsiveness to diverse perspectives. 
+Through this iterative process of review and revision, FAST-
+NUCES aims to continuously enhance its Generative AI policies, 
+fostering a supportive and adaptive framework for responsible 
+Generative AI utilization across the University community.

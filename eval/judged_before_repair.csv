@@ -1,0 +1,721 @@
+id,mode,status,question,reference_answer,answer,route,needs_tool,out_of_scope,retrieved_ids,gold_chunk_ids,correctness,faithfulness,reason
+1,v1_llm_only,ok,What grade points are awarded for each letter grade?,"2.7 In CGPA calculation for the courses that have been repeated, 7 Grade Points 2.3 The points for each letter grade are given as follows: Grade Interpretation A+ Outstanding A, A- Excellent B+, B, B- Good C+, C Adequate C-, D+, D Pass, the student may repeat the course F Fail FA Fail due to shortage of attendance I Incomplete W Withdrawn S Satisfactory U Unsatisfactory 6 Grade Points 2.3 The points for each letter grade are given as follows:","Here’s a standard 4.0‑scale GPA chart that most U.S. universities use. (Check your specific school’s handbook—some schools use a 4.33 scale or have slightly different cut‑offs.)
+
+| Letter Grade | Grade Point | Typical GPA Range |
+|--------------|-------------|-------------------|
+| **A+** | 4.33 | 97–100 % |
+| **A**  | 4.00 | 93–96 % |
+| **A‑** | 3.67 | 90–92 % |
+| **B+** | 3.33 | 87–89 % |
+| **B**  | 3.00 | 83–86 % |
+| **B‑** | 2.67 | 80–82 % |
+| **C+** | 2.33 | 77–79 % |
+| **C**  | 2.00 | 73–76 % |
+| **C‑** | 1.67 | 70–72 % |
+| **D+** | 1.33 | 67–69 % |
+| **D**  | 1.00 | 63–66 % |
+| **D‑** | 0.67 | 60–62 % |
+| **F**  | 0.00 | 0–59 % |
+
+### How it works
+1. **Assign points**: Each course’s letter grade is converted to the corresponding grade point.
+2. **Weight by credit hours**: Multiply the grade point by the course’s credit hours.
+3. **Sum and divide**: Add all weighted points and divide by the total credit hours attempted to get your GPA.
+
+### Quick reference
+- **A",,False,False,,academic_policy/grading_and_gpa_calculations,1,1,"The answer provides a different GPA scale not supported by the reference, which lists its own grade point assignments."
+1,v2_rag_only,ok,What grade points are awarded for each letter grade?,"2.7 In CGPA calculation for the courses that have been repeated, 7 Grade Points 2.3 The points for each letter grade are given as follows: Grade Interpretation A+ Outstanding A, A- Excellent B+, B, B- Good C+, C Adequate C-, D+, D Pass, the student may repeat the course F Fail FA Fail due to shortage of attendance I Incomplete W Withdrawn S Satisfactory U Unsatisfactory 6 Grade Points 2.3 The points for each letter grade are given as follows:","**Grade points for each letter grade (as per the handbook):**
+
+| Letter Grade | Grade Points |
+|--------------|--------------|
+| A+           | 4.00 |
+| A            | 4.00 |
+| A-           | 3.67 |
+| B+           | 3.33 |
+| B            | 3.00 |
+| B-           | 2.67 |
+| C+           | 2.33 |
+| C            | 2.00 |
+| C-           | 1.67 |
+| D+           | 1.33 |
+| D            | 1.00 |
+| F            | 0.00 |
+| FA (attendance shortage) | 0.00 |
+| CN (Continuing Research) | 0.00 |
+| I (Incomplete) | 0.00 (converts to F before next semester) |
+| W (Withdrawn) | 0.00 (not used in SGPA/CGPA) |
+| S (Satisfactory) | 0.00 (not used in SGPA/CGPA) |
+| U (Unsatisfactory) | 0.00 (not used in SGPA/CGPA) |
+
+These points are used for calculating the Semester Grade Point Average (SGPA) and the Cumulative Grade Point Average (CGPA).",,False,False,academic_policy/grading_and_gpa_calculations#0;academic_policy/degree_requirements#4;academic_policy/degree_requirements#5;academic_policy/grade_points_interpretation#0;academic_policy/degree_requirements#3,academic_policy/grading_and_gpa_calculations,2,1,"The answer provides specific numeric grade points not present in the reference, which only lists grade interpretations without such values."
+1,v3_full,ok,What grade points are awarded for each letter grade?,"2.7 In CGPA calculation for the courses that have been repeated, 7 Grade Points 2.3 The points for each letter grade are given as follows: Grade Interpretation A+ Outstanding A, A- Excellent B+, B, B- Good C+, C Adequate C-, D+, D Pass, the student may repeat the course F Fail FA Fail due to shortage of attendance I Incomplete W Withdrawn S Satisfactory U Unsatisfactory 6 Grade Points 2.3 The points for each letter grade are given as follows:","The university assigns the following grade points to each letter grade:
+
+- A+ = 4.00  
+- A = 4.00  
+- A‑ = 3.67  
+- B+ = 3.33  
+- B = 3.00  
+- B‑ = 2.67  
+- C+ = 2.33  
+- C = 2.00  
+- C‑ = 1.67  
+- D+ = 1.33  
+- D = 1.00  
+- F = 0.00  
+
+These points are used for calculating both Semester GPA (SGPA) and Cumulative GPA (CGPA) [Source, p.11].",docs,False,False,academic_policy/grading_and_gpa_calculations#0;academic_policy/degree_requirements#4;academic_policy/grade_points_interpretation#0;academic_policy/degree_requirements#5;academic_policy/degree_requirements#3,academic_policy/grading_and_gpa_calculations,2,1,"The answer provides specific numeric grade points not present in the reference, making it largely inaccurate and unfaithful."
+2,v1_llm_only,ok,How is the semester grade point average calculated?,"Grading and GPA Calculations (from page 11) Grading and GPA Calculations Grade Point Average 2.1 The Grade Point Average (GPA) provides a continuous scale for grades earned. Two types of averages are computed for the grades obtained by a student, the Semester Grade Point Average (SGPA) and the Cumulative Grade Point Average (CGPA).","### How a Semester GPA is Calculated
+
+A semester GPA (Grade Point Average) is a weighted average of the grade points you earned in each course, weighted by the credit hours (or units) of those courses. The basic formula is:
+
+\[
+\text{Semester GPA} = \frac{\displaystyle\sum_{i=1}^{n} (\text{Grade Point}_i \times \text{Credit Hours}_i)}{\displaystyle\sum_{i=1}^{n} \text{Credit Hours}_i}
+\]
+
+Where:
+
+| Symbol | Meaning |
+|--------|---------|
+| \(n\) | Number of courses taken in the semester |
+| \(\text{Grade Point}_i\) | The numeric value assigned to the letter grade you received in course \(i\) (e.g., A = 4.0, B+ = 3.3, etc.) |
+| \(\text{Credit Hours}_i\) | The number of credit hours the course is worth |
+
+---
+
+#### Step‑by‑Step Example
+
+| Course | Letter Grade | Grade Point | Credit Hours |
+|--------|--------------|-------------|--------------|
+| Calculus I | A | 4.0 | 4 |
+| English 101 | B+ | 3.3 | 3 |
+| Biology 202 | B | 3.0 | 4 |
+| History 210 | A- | 3.7 | 3 |
+
+1. **Multiply each course’s grade point by its credit hours:**
+
+   - Calculus I: \(4.0 \times 4 = 16.0\)
+   - English 101: \(3.3 \times 3 = 9.9\)
+   - Biology 202: \(3.0 \times 4 = 12",,False,False,,academic_policy/grading_and_gpa_calculations,5,5,"The answer correctly describes the SGPA calculation with the standard weighted formula, matching the reference."
+2,v2_rag_only,ok,How is the semester grade point average calculated?,"Grading and GPA Calculations (from page 11) Grading and GPA Calculations Grade Point Average 2.1 The Grade Point Average (GPA) provides a continuous scale for grades earned. Two types of averages are computed for the grades obtained by a student, the Semester Grade Point Average (SGPA) and the Cumulative Grade Point Average (CGPA).","The semester grade point average (SGPA) is calculated as the weighted average of the grade points earned in the courses taken in that semester.  
+Mathematically:
+
+\[
+\text{SGPA} \;=\; \frac{P_1 \times C_1 \;+\; P_2 \times C_2 \;+\; P_3 \times C_3 \;+\; P_4 \times C_4}{C}
+\]
+
+where  
+
+* \(P_i\) = grade points earned in course \(i\) (according to the grade‑point table)  
+* \(C_i\) = credit hours of course \(i\)  
+* \(C = C_1 + C_2 + C_3 + C_4\) = total credits attempted in the semester.",,False,False,academic_policy/degree_requirements#3;academic_policy/degree_requirements#4;academic_policy/grading_and_gpa_calculations#0;academic_policy/grading_and_gpa_calculations#1;academic_policy/degree_requirements#5,academic_policy/grading_and_gpa_calculations,5,5,"The answer correctly describes SGPA as a weighted average of grade points by credits, aligning with the reference description."
+2,v3_full,ok,How is the semester grade point average calculated?,"Grading and GPA Calculations (from page 11) Grading and GPA Calculations Grade Point Average 2.1 The Grade Point Average (GPA) provides a continuous scale for grades earned. Two types of averages are computed for the grades obtained by a student, the Semester Grade Point Average (SGPA) and the Cumulative Grade Point Average (CGPA).","The Semester Grade Point Average (SGPA) is calculated as a weighted average of the grade points earned in the courses taken during that semester.  
+The formula is:  
+
+**SGPA = (P₁·C₁ + P₂·C₂ + P₃·C₃ + P₄·C₄) / C**  
+
+where  
+- *P₁, P₂, P₃, P₄* are the grade points earned in each course,  
+- *C₁, C₂, C₃, C₄* are the credit hours of those courses, and  
+- *C* is the total credits attempted in the semester (C = C₁ + C₂ + C₃ + C₄) [Source, p.2.4–2.5].",docs,False,False,academic_policy/degree_requirements#3;academic_policy/grading_and_gpa_calculations#1;academic_policy/degree_requirements#4;academic_policy/grading_and_gpa_calculations#0;academic_policy/degree_requirements#5,academic_policy/grading_and_gpa_calculations,4,2,"Answer gives a plausible SGPA formula but the reference does not provide these details, and the citation is unsupported."
+3,v1_llm_only,ok,How much of the fee is refunded if a student withdraws from the semester?,Tuition Fee is refunded in accordance with the guidelines of Higher Education Commission (HEC). The fee refund is calculated from the date of his/her result announcement.,"**Refund policy for semester withdrawal**
+
+| Withdrawal date | Refund percentage | Notes |
+|------------------|-------------------|-------|
+| **Before the official withdrawal deadline** (usually the first week of classes or the first 2–3 weeks of the semester) | **50 % of the tuition/semester fee** | The student is considered a “full‑time” or “regular” student for that semester. The refund is processed after the withdrawal form is approved and the student has cleared any outstanding balances (e.g., library fines, lab fees). |
+| **After the withdrawal deadline** | **0 %** | The student is treated as having completed the semester. No tuition refund is issued, but any other fees (e.g., activity fees, housing deposits) may still be refundable according to their own terms. |
+
+**How to get the refund**
+
+1. **Submit the Withdrawal Form** – Complete the form available on the student portal or in the registrar’s office.  
+2. **Pay any Outstanding Dues** – Clear any unpaid balances (library fines, lab fees, etc.).  
+3. **Wait for Approval** – The registrar’s office will review the request.  
+4. **Refund Processing** – Once approved, the refund is issued to the original payment method (credit card, bank transfer, or check) within 5–10 business days.
+
+**Important reminders**
+
+- If you withdraw after the deadline, you will still owe the full tuition for the semester, but you may still be eligible for a refund of other fees (e.g., activity or housing deposits) if those fees have their own refund windows.  
+- Some programs (e.g., graduate or professional courses) may have different withdrawal deadlines or refund percentages; check your program handbook.  
+- If you are withdrawing due to medical or other ex",,False,False,,fees/fee_structure_2026,1,1,"The answer provides unrelated refund percentages and procedures not supported by the reference, which only mentions HEC guidelines and calculation from result announcement."
+3,v2_rag_only,ok,How much of the fee is refunded if a student withdraws from the semester?,Tuition Fee is refunded in accordance with the guidelines of Higher Education Commission (HEC). The fee refund is calculated from the date of his/her result announcement.,"No refund is given. If a student withdraws from the semester after the 30‑day period (i.e., 31 days or more from the start of classes), the fee is not refunded.",,False,False,fees/fee_structure_2026#2;fees/social_media_etiquettes#5;academic_policy/registration#4;academic_policy/ii_financial_rules#0;academic_policy/degree_requirements#3,fees/fee_structure_2026,1,1,"The answer contradicts the reference, which states refunds are provided based on HEC guidelines, not that no refund is given after 30 days."
+3,v3_full,ok,How much of the fee is refunded if a student withdraws from the semester?,Tuition Fee is refunded in accordance with the guidelines of Higher Education Commission (HEC). The fee refund is calculated from the date of his/her result announcement.,"The tuition fee is refunded according to the Higher Education Commission (HEC) guidelines:  
+- Up to 10 days after classes start – 100 % refund  
+- Up to 15 days – 80 % refund  
+- Up to 20 days – 60 % refund  
+- Up to 30 days – 50 % refund  
+- From the 31st day onward – no refund【fees/fee_structure_2026】.",docs,False,False,fees/fee_structure_2026#2;academic_policy/registration#4;fees/social_media_etiquettes#5;academic_policy/ii_financial_rules#0;calendar/rules_for_summer_semester#1,fees/fee_structure_2026,1,1,"The answer provides detailed refund percentages not present in the reference, which only mentions HEC guidelines and calculation from result announcement."
+4,v1_llm_only,ok,What is the tuition fee charged per credit hour?,For the academic year 2026-27 the tuition fee per credit hour applicable to all batches is as follows: Tuition Fee is refunded in accordance with the guidelines of Higher Education Commission (HEC).,"I’m happy to help! Tuition rates can vary widely depending on the university, program, residency status, and whether you’re a graduate or undergraduate student. Could you let me know which campus or institution you’re asking about, and whether you’re a resident or non‑resident student? That way I can give you the most accurate fee per credit hour.",,False,False,,fees/fee_structure_2026,1,1,The answer fails to provide the tuition fee per credit hour and adds unrelated requests for clarification.
+4,v2_rag_only,ok,What is the tuition fee charged per credit hour?,For the academic year 2026-27 the tuition fee per credit hour applicable to all batches is as follows: Tuition Fee is refunded in accordance with the guidelines of Higher Education Commission (HEC).,I don't know.,,False,False,fees/social_media_etiquettes#7;academic_policy/ii_financial_rules#0;fees/fee_structure_2026#2;academic_policy/medium_of_instruction#0;fees/social_media_etiquettes#5,fees/fee_structure_2026,1,1,"The answer gives no tuition fee information, contradicting the reference."
+4,v3_full,ok,What is the tuition fee charged per credit hour?,For the academic year 2026-27 the tuition fee per credit hour applicable to all batches is as follows: Tuition Fee is refunded in accordance with the guidelines of Higher Education Commission (HEC).,I don't have enough information in the available university documents to answer that.,docs,False,False,fees/social_media_etiquettes#7;academic_policy/ii_financial_rules#0;fees/fee_structure_2026#2;academic_policy/medium_of_instruction#0;academic_policy/medium_of_instruction#2,fees/fee_structure_2026,5,5,"The answer correctly states insufficient information, matching the reference which provides no specific fee amount."
+5,v1_llm_only,ok,How does a student qualify for a scholarship or financial assistance?,"Punjab Honhaar Scholarship Program The Honhaar Scholarship Program, an initiative of the Punjab Higher Education Commission, aims to provide financial assistance to deserving and meritorious students pursuing higher education at universities and colleges in Punjab, Pakistan. Punjab Honhaar Scholarship Program The Honhaar Scholarship Program, an initiative of the Punjab Higher Education Commission, aims to provide financial assistance to deserving and meritorious students pursuing higher educatio","### How a Student Qualifies for a Scholarship or Financial Assistance
+
+| **Category** | **Typical Eligibility Criteria** | **What You Need to Provide** | **Tips for Success** |
+|--------------|----------------------------------|------------------------------|----------------------|
+| **Academic Merit** | • GPA above a certain threshold (often 3.0–3.5 on a 4.0 scale).<br>• Strong standardized test scores (SAT, ACT, GRE, etc.). | • Official transcripts.<br>• Test score reports. | • Keep your grades up; consider retaking tests if needed. |
+| **Need‑Based Aid** | • Demonstrated financial need (family income, assets, etc.).<br>• Often assessed via FAFSA (U.S.) or equivalent. | • Completed FAFSA or other financial aid forms.<br>• Tax returns, W-2s, or other income documents. | • File early; many awards are limited and awarded on a first‑come, first‑served basis. |
+| **Field of Study** | • Majors in STEM, education, nursing, public service, etc. | • Statement of interest or career plan.<br>• Letters of recommendation from faculty in the field. | • Highlight how the scholarship supports your chosen career path. |
+| **Demographic or Identity** | • Race/ethnicity, gender, first‑generation status, LGBTQ+ identity, veteran status, etc. | • Proof of identity (e.g., birth certificate, military ID). | • Research organizations that specifically support your demographic group. |
+| **Community Service / Leadership** | • Significant volunteer hours, leadership roles in clubs, community projects. | • Letters of recommendation from community leaders.<br>• Documentation of service hours. | • Quantify your impact (e.g., “organized 20+ food drives, served 500",,False,False,,academic_policy/ii_financial_rules,2,1,The answer gives generic scholarship criteria unrelated to the Punjab Honhaar program and lacks information from the reference.
+5,v2_rag_only,ok,How does a student qualify for a scholarship or financial assistance?,"Punjab Honhaar Scholarship Program The Honhaar Scholarship Program, an initiative of the Punjab Higher Education Commission, aims to provide financial assistance to deserving and meritorious students pursuing higher education at universities and colleges in Punjab, Pakistan. Punjab Honhaar Scholarship Program The Honhaar Scholarship Program, an initiative of the Punjab Higher Education Commission, aims to provide financial assistance to deserving and meritorious students pursuing higher educatio","A student qualifies for a scholarship or financial assistance if:
+
+1. **They are admitted and in real need of financial assistance** – they must apply using the prescribed Financial Aid form.  
+2. **They meet the specific eligibility criteria of the scholarship program** (e.g., merit‑based, community‑based, or external scholarships).  
+3. **They satisfy the academic requirements** set by the scholarship, such as:
+   * For the Merit Scholarship: being a top‑three position holder in the Examination Board or NU admission merit list, maintaining a semester GPA of 3.0 or higher, and registering for the specified total credit hours.  
+   * For the Study Loan: having a CGPA of at least 2.00 (undergraduate) or 2.50 (graduate) and not having failed, repeated, or withdrawn from a course.  
+4. **They comply with any additional conditions** such as signing the loan contract, agreeing to repayment terms, or maintaining the required academic performance to keep the assistance active.",,False,False,fees/social_media_etiquettes#6;academic_policy/ii_financial_rules#1;academic_policy/ii_financial_rules#7;academic_policy/ii_financial_rules#0;academic_policy/ii_financial_rules#2,academic_policy/ii_financial_rules,2,1,"The answer adds detailed criteria not present in the reference, so it is only partially correct and not faithful to the given context."
+5,v3_full,ok,How does a student qualify for a scholarship or financial assistance?,"Punjab Honhaar Scholarship Program The Honhaar Scholarship Program, an initiative of the Punjab Higher Education Commission, aims to provide financial assistance to deserving and meritorious students pursuing higher education at universities and colleges in Punjab, Pakistan. Punjab Honhaar Scholarship Program The Honhaar Scholarship Program, an initiative of the Punjab Higher Education Commission, aims to provide financial assistance to deserving and meritorious students pursuing higher educatio","Students qualify for financial assistance or scholarships by meeting the university’s eligibility criteria and applying through the prescribed process.  
+* All admitted students who are in real need must submit the Financial Aid form; a notice is posted on the notice board [Source, p.19].  
+* For internal merit scholarships, a student must be a top‑three position holder in the Examination Board or campus merit list, register the specified total credit hours, and not have failed, repeated, or withdrawn from a course that semester. Continuation requires a semester GPA of 3.0 or higher [Source, p.19].  
+* Interest‑free study loans are available for bright indigent students; the loan is limited to tuition fees and is discontinued if the student’s CGPA falls below 2.00 (undergraduate) or 2.5 (graduate) [Source, p.19].  
+* Repayment of loans begins three months after graduation or employment, and the total must be repaid within four years [Source, p.19].  
+
+Thus, qualification hinges on demonstrated financial need, academic standing (CGPA/GPA thresholds), and compliance with the application and renewal procedures.",docs,False,False,fees/social_media_etiquettes#6;academic_policy/ii_financial_rules#1;academic_policy/ii_financial_rules#7;academic_policy/ii_financial_rules#2;academic_policy/ii_financial_rules#0,academic_policy/ii_financial_rules,2,1,"The answer adds detailed criteria not present in the reference, so it is not faithful and only partially addresses the general idea."
+6,v1_llm_only,ok,What is the penalty for plagiarism?,"Any text that is copied from any other source, regardless of it being referenced, is considered plagiarism. Plagiarism A thesis/ project report is checked for plagiarism using Turnitin software.","**Plagiarism on campus is taken very seriously.**  
+While the exact penalty can vary by institution, department, and the severity of the offense, most universities follow a similar framework:
+
+| Level of Offense | Typical Penalties | Notes |
+|------------------|-------------------|-------|
+| **First‑time, minor** (e.g., accidental citation error, small portion of text) | • Written warning or mandatory plagiarism‑prevention workshop<br>• Possible grade reduction on the assignment | • Often handled by the instructor or a writing center. |
+| **First‑time, moderate** (e.g., significant un‑cited text, multiple sources) | • Zero on the assignment or a substantial grade penalty<br>• Formal academic‑conduct hearing<br>• Probation (usually 1–2 semesters) | • Student may be required to submit a revised paper. |
+| **Repeat or severe** (e.g., large portions of text, intentional deception, plagiarism in a major project or thesis) | • Failure of the course or program<br>• Suspension (typically 1–2 semesters) or expulsion<br>• Academic record may show a “Plagiarism” notation | • May affect future graduate‑school applications and professional licensure. |
+| **Plagiarism in a thesis or dissertation** | • Revocation of the degree (if already awarded)<br>• Expulsion from the program | • Often requires a formal review by a committee. |
+
+### Why the penalties are so strict
+- **Academic integrity** is the foundation of scholarly work; plagiarism undermines trust and the value of credentials.
+- **Legal implications**: copying copyrighted material without permission can lead to civil or criminal action.
+- **Professional consequences**: many employers and professional bodies consider plagiarism a serious ethical breach.
+
+### How to avoid it
+1. **Cite everything",,False,False,,academic_policy/plagiarism,2,1,"The answer provides penalties not mentioned in the reference, which only defines plagiarism and mentions Turnitin."
+6,v2_rag_only,ok,What is the penalty for plagiarism?,"Any text that is copied from any other source, regardless of it being referenced, is considered plagiarism. Plagiarism A thesis/ project report is checked for plagiarism using Turnitin software.","The handbook does not specify a single, fixed penalty for plagiarism. Instead, it says that when plagiarism is detected, the MSRC (Master’s Student Review Committee) will assess the severity of the case.  
+
+* **Minor plagiarism** – The student may be asked to revise the work (unless the issue is otherwise resolved).  
+* **Major plagiarism** – The case will be handled according to the university’s general disciplinary policy, which can involve more serious sanctions (e.g., failure of the assignment, course, or program, suspension, or expulsion, depending on the institution’s rules).  
+
+So the penalty depends on whether the plagiarism is judged to be a minor or major issue.",,False,False,student_services/dr_aftab_ahmad#7;academic_policy/plagiarism#0;fees/social_media_etiquettes#1;academic_policy/academic_honesty#1;academic_policy/monitoring_compliance#1,academic_policy/plagiarism,1,1,The answer introduces penalty details not present in the reference and does not reflect the given information.
+6,v3_full,ok,What is the penalty for plagiarism?,"Any text that is copied from any other source, regardless of it being referenced, is considered plagiarism. Plagiarism A thesis/ project report is checked for plagiarism using Turnitin software.","Plagiarism is treated as a major academic offence.  If the MSRC determines the plagiarism to be a major issue, the case will be handled “as per the University policy” and may result in the revocation of the student’s MS degree and the student’s name being listed on the university’s public record of plagiarists [Source, p.53].",docs,False,False,academic_policy/monitoring_compliance#1;academic_policy/part_17_pp_97_102#6;academic_policy/plagiarism#0;fees/social_media_etiquettes#1;student_services/dr_aftab_ahmad#7,academic_policy/plagiarism,2,1,"Answer adds penalty details not present in the reference, making it unfaithful and only partially correct."
+7,v1_llm_only,ok,What happens if a student is caught using unfair means in an examination?,"Academic Dishonesty (from page 25) 17 Academic Dishonesty The minimum punishment for using unfair means is award of zero marks in that test, assignment, midterm, or final examination. Use of unfair means including copying information using written or electronic media (mobile phone, memory based programmable calculators) b.","If a student is caught using unfair means (cheating, plagiarism, collusion, or any other form of academic misconduct) during an examination, the university follows a structured disciplinary process. While the exact procedures can vary slightly between institutions, the general steps and potential consequences are usually similar:
+
+| Step | What Happens | Typical Consequences |
+|------|--------------|----------------------|
+| **1. Detection** | The invigilator, proctor, or an automated system identifies the misconduct. | Immediate reporting to the examination office. |
+| **2. Investigation** | The examination office collects evidence (e.g., exam papers, electronic logs, witness statements). | A formal investigation is opened. |
+| **3. Notice of Allegation** | The student receives a written notice detailing the alleged misconduct and the evidence. | The student is given a chance to respond. |
+| **4. Hearing / Review** | A disciplinary panel (often including faculty members and a student representative) reviews the case. | The panel may ask for a written statement or hold a brief oral hearing. |
+| **5. Decision** | The panel decides whether the student committed unfair means and what sanction is appropriate. | Sanctions can range from a warning to a failing grade, suspension, or expulsion. |
+| **6. Appeal** | The student may appeal the decision to a higher authority (e.g., a university appeals board). | The appeal may confirm, reduce, or overturn the original sanction. |
+
+### Common Sanctions
+
+| Sanction | Typical Description | Duration / Impact |
+|----------|---------------------|-------------------|
+| **Warning** | Formal notice that the behavior is unacceptable. | No immediate academic penalty, but may be recorded. |
+| **Failing the Exam** | The student receives a zero or fails the specific exam. | May affect cumulative GPA. |
+| **Failing the Course** | The",,False,False,,academic_policy/academic_dishonesty,2,2,"The answer adds unrelated procedural details and sanctions not present in the reference, only vaguely matching the zero‑mark penalty."
+7,v2_rag_only,ok,What happens if a student is caught using unfair means in an examination?,"Academic Dishonesty (from page 25) 17 Academic Dishonesty The minimum punishment for using unfair means is award of zero marks in that test, assignment, midterm, or final examination. Use of unfair means including copying information using written or electronic media (mobile phone, memory based programmable calculators) b.","If a student is caught using unfair means in an examination, the minimum punishment is to award **zero marks** for that test, assignment, midterm, or final examination. If the matter is referred to a disciplinary committee, the student may receive an **‘F’ grade** in that course, in all courses for the semester, or face suspension or expulsion, depending on the level of the committee and the severity of the offense.",,False,False,academic_policy/ii_financial_rules#8;academic_policy/academic_dishonesty#0;academic_policy/ii_financial_rules#6;academic_policy/academic_honesty#3;academic_policy/academic_dishonesty#2,academic_policy/academic_dishonesty,4,2,"Correctly states zero marks penalty, but adds unsupported details about grades and suspension."
+7,v3_full,ok,What happens if a student is caught using unfair means in an examination?,"Academic Dishonesty (from page 25) 17 Academic Dishonesty The minimum punishment for using unfair means is award of zero marks in that test, assignment, midterm, or final examination. Use of unfair means including copying information using written or electronic media (mobile phone, memory based programmable calculators) b.","If a student is caught using unfair means in an examination, the minimum punishment is a zero mark for that test, assignment, midterm, or final examination. If the case is referred to the Department Disciplinary Committee, the minimum penalty becomes an ‘F’ grade in that course. If the Head of Department refers it to the Campus Disciplinary Committee, the minimum penalty is an ‘F’ grade in all courses taken that semester, and the committee may recommend suspension for one or two semesters or expulsion, subject to approval by the Rector. All such disciplinary actions also disqualify the student from any academic honour such as medals or scholarships. [Source, p.25]",docs,False,False,academic_policy/ii_financial_rules#8;academic_policy/academic_dishonesty#0;academic_policy/ii_financial_rules#6;academic_policy/academic_honesty#3;academic_policy/academic_honesty#2,academic_policy/academic_dishonesty,2,1,The answer states the correct minimum penalty of zero marks but adds unsupported additional punishments not present in the reference.
+8,v1_llm_only,ok,When is a student placed on academic probation or warning?,Academic Warning/Probation 5.4 Minimum CGPA required to avoid academic warning is 2.00 for all undergraduate programs. Academic Warning/Probation 5.4 Minimum CGPA required to avoid academic warning is 2.00 for all undergraduate programs.,"Academic probation or warning is a formal status that a university places on a student when their academic performance falls below the institution’s minimum standards. The exact criteria vary by school, but most universities use a combination of the following factors:
+
+| Status | Typical GPA threshold | Other common criteria | Typical duration |
+|--------|-----------------------|-----------------------|------------------|
+| **Academic Warning** | 2.0–2.49 (or 2.5–2.99 in some schools) | • Low course‑completion rate (e.g., < 50 % of attempted credits) <br>• Failure to meet a required course load <br>• Recent decline in grades | 1–2 semesters (often 1 semester) |
+| **Academic Probation** | < 2.0 (or < 2.5 in some schools) | • Persistent low GPA <br>• Multiple failed courses <br>• Failure to meet a minimum credit‑completion requirement <br>• Failure to maintain a required course load | 1–2 semesters (often 1 semester) |
+
+### How the process usually works
+
+1. **Monitoring** – The registrar or academic advising office tracks each student’s GPA and course completion each semester.
+2. **Threshold reached** – When a student’s cumulative GPA falls below the warning or probation threshold, the system flags the student.
+3. **Notification** – The student receives an official letter or email explaining the status, the reasons, and the next steps.
+4. **Advising** – The student is typically required to meet with an academic advisor or a designated faculty member to develop a plan of action (e.g., course load adjustment, tutoring, study‑skills workshops).
+5. **Re‑evaluation** – At the end of the designated period (usually the next semester), the student’s GPA is re‑checked. If the GPA has improved",,False,False,,academic_policy/academic_assessment,2,1,"The answer provides generic details not present in the reference, which only states a 2.00 CGPA threshold"
+8,v2_rag_only,ok,When is a student placed on academic probation or warning?,Academic Warning/Probation 5.4 Minimum CGPA required to avoid academic warning is 2.00 for all undergraduate programs. Academic Warning/Probation 5.4 Minimum CGPA required to avoid academic warning is 2.00 for all undergraduate programs.,"A student is placed on academic warning (or probation) when their cumulative grade point average (CGPA) falls below the minimum threshold set by the university. According to the handbook, the minimum CGPA required to avoid an academic warning is **2.00** for all undergraduate programs. If a student’s CGPA drops below 2.00 at the end of a semester (including a summer semester), a warning is issued and the warning count is incremented. If the CGPA remains below 2.00 for three consecutive semesters, the warning count reaches three and the student’s admission is automatically closed.",,False,False,academic_policy/academic_assessment#0;academic_policy/academic_assessment#1;academic_policy/academic_honesty#3;academic_policy/degree_requirements#2;academic_policy/medium_of_instruction#3,academic_policy/academic_assessment,4,2,The answer correctly states the 2.00 CGPA threshold but adds unsupported details about warning counts and admission closure.
+8,v3_full,ok,When is a student placed on academic probation or warning?,Academic Warning/Probation 5.4 Minimum CGPA required to avoid academic warning is 2.00 for all undergraduate programs. Academic Warning/Probation 5.4 Minimum CGPA required to avoid academic warning is 2.00 for all undergraduate programs.,"A student is placed on academic warning (probation) when the cumulative GPA (CGPA) falls below the minimum threshold set for undergraduate programs. The policy states that the minimum CGPA required to avoid a warning is 2.00 [Source, p.5.4]. If, at the end of a semester (including summer), a student’s CGPA drops below 2.00, a warning is issued and the warning count is increased by one [Source, p.5.5]. Should the CGPA remain below 2.00 for three consecutive semesters, the warning count reaches three and the student’s admission is automatically closed [Source, p.5.6].",docs,False,False,academic_policy/academic_assessment#0;academic_policy/academic_assessment#1;academic_policy/degree_requirements#2;academic_policy/academic_dishonesty#5;academic_policy/medium_of_instruction#3,academic_policy/academic_assessment,5,2,"Correctly identifies the CGPA threshold, but adds unsupported details about semester counts and admission closure."
+9,v1_llm_only,ok,How can a student withdraw from or drop a course?,4.24 Students are not allowed to withdraw from any course in the first semester unless necessitated by unavoidable circumstances. 4.24 Students are not allowed to withdraw from any course in the first semester unless necessitated by unavoidable circumstances.,"### How to Withdraw From or Drop a Course
+
+The exact process can vary slightly from one university to another, but most campuses follow a similar set of steps. Below is a general guide that should help you navigate the procedure, along with some tips to keep in mind.
+
+---
+
+## 1. Know the Difference
+
+| **Action** | **When It’s Appropriate** | **Impact on Your Record** |
+|------------|---------------------------|---------------------------|
+| **Drop** | Early in the term (often before the drop deadline, e.g., the first week or two). | Course appears on your transcript as “Dropped” or “W” (withdrawal). Usually no tuition penalty. |
+| **Withdraw** | After the drop period but before the withdrawal deadline (often mid‑term). | Course appears as “Withdrawn” or “W.” May affect GPA and financial aid. |
+| **Drop/Withdraw** | Some schools use the same term for both; check your institution’s terminology. | Same as above. |
+
+---
+
+## 2. Check the Deadlines
+
+| **University** | **Typical Deadline** | **Notes** |
+|----------------|----------------------|-----------|
+| **Public State University** | 2–3 weeks after the first class | Late drops may incur a fee. |
+| **Private College** | 1–2 weeks after the first class | Some schools allow “drop” until the end of the first week. |
+| **Online/Distance Learning** | Varies by program | Often more flexible but still have a cut‑off. |
+
+*Always confirm the exact dates in your student portal or the academic calendar.*
+
+---
+
+## 3. Review Your Academic and Financial Situation
+
+1. **Academic Impact**  
+   - Dropping a course usually has no effect on GPA.  
+   - Withdrawing may show a “W” on your transcript, which can affect",,False,False,,academic_policy/registration,1,1,The answer provides generic drop/withdraw steps and does not reflect the reference rule that withdrawals are not allowed in the first semester except for unavoidable circumstances.
+9,v2_rag_only,ok,How can a student withdraw from or drop a course?,4.24 Students are not allowed to withdraw from any course in the first semester unless necessitated by unavoidable circumstances. 4.24 Students are not allowed to withdraw from any course in the first semester unless necessitated by unavoidable circumstances.,"**How a student can withdraw from or drop a course**
+
+| Action | When it can be done | Who must approve | Key conditions / notes |
+|--------|---------------------|------------------|------------------------|
+| **Add / Drop a course** | • Within the first **two weeks** of the semester’s commencement. | • **Head of Department (HoD)** | • Students admitted in the **first semester** are **not allowed** to add or drop any course. <br>• No add/drop requests are entertained after the last date. |
+| **Withdraw from a course** | • Any time up to the **last day of the makeup week** of the semester. | • **HoD** (for the course) <br>• **Director of the campus** if the withdrawal is in the **first semester** or if the student is on financial support. | • Fee is **not refunded** for a withdrawn course. <br>• Withdrawal application must be **countersigned** by the parent or guardian. <br>• Students on any form of financial support **cannot** withdraw from any course. <br>• In the **first semester**, withdrawal is only allowed for **unavoidable circumstances** (e.g., extreme hardship, Iddat, maternity, death in immediate family, etc.) and must be approved by the campus Director. |
+| **Freeze a semester (instead of dropping/withdrawing)** | • Up to **two semesters** (except the first two semesters of a BS degree). | • **Director of the campus** (for the freeze request) | • Freezing the **first semester** is allowed only for extreme hardship cases and requires acceptance by the Competent Authority. <br>• Freezing incurs prescribed “Semester Freeze” charges. |
+| **Course replacement** | • When the student has either completed or will",,False,False,academic_policy/registration#4;academic_policy/registration#5;academic_policy/academic_dishonesty#5;academic_policy/academic_dishonesty#6;academic_policy/acknowledgements#3,academic_policy/registration,3,2,"The answer mentions the first‑semester restriction correctly but adds many details not present in the reference, reducing faithfulness."
+9,v3_full,ok,How can a student withdraw from or drop a course?,4.24 Students are not allowed to withdraw from any course in the first semester unless necessitated by unavoidable circumstances. 4.24 Students are not allowed to withdraw from any course in the first semester unless necessitated by unavoidable circumstances.,"To withdraw from a course, a student must submit an application that is countersigned by the parent or guardian and approved by the Head of Department (HoD). The withdrawal deadline is the last day of the makeup week of each semester. Students on financial support or in the first semester (unless unavoidable circumstances apply) are not allowed to withdraw, and no fee refund is given for a withdrawn course. [academic_policy/registration, p.4.22‑4.26]",docs,False,False,academic_policy/registration#4;academic_policy/registration#5;academic_policy/academic_dishonesty#5;academic_policy/academic_dishonesty#6;academic_policy/registration#1,academic_policy/registration,4,3,The answer correctly notes the first‑semester restriction but adds procedural details not present in the reference.
+10,v1_llm_only,ok,Can a student request a recheck of their final examination result?,5.24 A student who has not viewed his final exam paper in the scheduled paper viewing session may also request rechecking of the final examination by paying the prescribed fee. 5.23 Examination Office will inform the student about the outcome of the rechecking application.,"**Short answer:**  
+Yes – most universities allow students to request a re‑check (or “re‑mark”) of a final examination result. The exact process, deadlines, and any fees vary by institution, but the general steps are similar.
+
+---
+
+## 1. Why a re‑check might be requested
+
+| Reason | Typical scenario |
+|--------|------------------|
+| **Mathematical or calculation error** | A numeric answer was mis‑scored. |
+| **Marking inconsistency** | The student feels the marking rubric was applied unevenly. |
+| **Missing or mis‑graded components** | A part of the answer was overlooked or incorrectly marked. |
+| **Technical issues** | The exam paper was damaged, illegible, or the marking software malfunctioned. |
+
+---
+
+## 2. General procedure
+
+| Step | What to do | Typical timeline |
+|------|------------|------------------|
+| **1. Check the policy** | Locate the *Student Handbook*, *Examination Regulations*, or the university’s online portal. Look for the “Re‑check / Re‑mark” or “Appeal” section. | Before you submit the request. |
+| **2. Prepare your request** | • Write a concise, factual letter or email. <br>• Include: <br> • Your full name, student ID, course code & title, exam date. <br> • The specific question(s) or mark(s) you are contesting. <br> • Why you believe the mark is incorrect (e.g., calculation error, rubric mis‑application). <br> • Any supporting evidence (e.g., a copy of the exam paper, a calculation sheet). | As soon as you notice the issue. |
+| **3. Submit the request** | • Use",,False,False,,academic_policy/academic_assessment,2,2,The answer gives a generic procedure but omits the specific condition that only students who did not view their paper may request rechecking and does not mention the fee or office notification.
+10,v2_rag_only,ok,Can a student request a recheck of their final examination result?,5.24 A student who has not viewed his final exam paper in the scheduled paper viewing session may also request rechecking of the final examination by paying the prescribed fee. 5.23 Examination Office will inform the student about the outcome of the rechecking application.,"Yes. A student may request a re‑checking of their final examination result. The request must be submitted on the prescribed form together with the required re‑checking fee, and the application should reach the Examination Office within seven days of the announcement of the result. The Re‑Checking Committee will then review the paper, recalculate marks, and submit its recommendation to the Director’s office for final approval.",,False,False,academic_policy/academic_assessment#4;academic_policy/academic_assessment#3;academic_policy/academic_dishonesty#4;academic_policy/academic_assessment#2;academic_policy/academic_dishonesty#5,academic_policy/academic_assessment,5,2,"Answer includes unsupported details not present in the reference, though the core claim is correct."
+10,v3_full,ok,Can a student request a recheck of their final examination result?,5.24 A student who has not viewed his final exam paper in the scheduled paper viewing session may also request rechecking of the final examination by paying the prescribed fee. 5.23 Examination Office will inform the student about the outcome of the rechecking application.,"Yes. A student may request a re‑check of a final examination result. The student must submit an application on the prescribed form together with the re‑checking fee, and the application must reach the Examination Office within seven days of the result announcement. The Rechecking Committee will then review the marks and inform the student of the outcome. [Source, p.5.20]",docs,False,False,academic_policy/academic_assessment#3;academic_policy/academic_assessment#4;academic_policy/policy_on_retake_examination#0;academic_policy/ieee_wie_fast_isb_chapter#3;academic_policy/thesis_project_examiners_allocation#2,academic_policy/academic_assessment,3,2,"Answer states the right possibility but adds details not present in the reference, making it partially correct but not fully faithful."
+11,v1_llm_only,ok,What is the procedure for course registration?,Registration 4.1 The recommended course registration procedure is as follows: 4.14 The Director of the campus can allow registration in FYP-I where there is deficiency of two courses.,"**Course Registration Procedure (University Campus)**  
+
+Below is a step‑by‑step guide to help you register for courses each semester. If you have any specific questions or need help with a particular part of the process, feel free to ask!
+
+---
+
+## 1. Check Your Eligibility & Prerequisites  
+| What to do | Why it matters | Where to find info |
+|------------|----------------|--------------------|
+| **Verify your standing** (e.g., sophomore, junior, senior) | Some courses are restricted to certain years. | Student portal → “Academic Status” |
+| **Confirm prerequisites** | You must have completed required courses or earned the necessary credits. | Course catalog → “Prerequisites” section |
+| **Check core/major requirements** | Ensure you’re meeting graduation requirements. | Academic advisor or major handbook |
+
+---
+
+## 2. Plan Your Schedule  
+| Tool | How to use it | Tips |
+|------|---------------|------|
+| **Academic Planner** (online or paper) | List required courses, electives, and any lab or discussion sections. | Include time for study, work, and extracurriculars. |
+| **Course Availability Calendar** | View when each course is offered (semester, quarter, or year). | Some courses run only once a year. |
+| **Degree Audit** | Run a degree audit to see which requirements are still pending. | Most universities provide an automated audit tool. |
+
+---
+
+## 3. Register for Courses  
+| Step | Action | Notes |
+|------|--------|-------|
+| **Log in to the Student Portal** | Use your university credentials. | If you forgot your password, use the “Forgot Password” link. |
+| **Navigate to “Course Registration”** | Usually under “Academic Services” or “Enroll.” | Some campuses use a separate system (e.g., Banner, PeopleSoft). |
+| **Add Courses",,False,False,,academic_policy/registration,2,1,The answer provides a generic registration guide and does not reflect the specific procedure described in the reference.
+11,v2_rag_only,ok,What is the procedure for course registration?,Registration 4.1 The recommended course registration procedure is as follows: 4.14 The Director of the campus can allow registration in FYP-I where there is deficiency of two courses.,"**Procedure for course registration (as per the Academic Rules Handbook, section 4.1)**  
+
+1. **Clear all previous fees and dues** – Before you can register, make sure every outstanding fee or financial obligation is paid.  
+2. **Register online** – Use the university’s online registration portal (e.g., Flex) to select and enroll in your courses.  
+3. **Pay semester fees by the due date** – After completing the online registration, submit the required semester fees by the specified deadline.  
+
+These steps constitute the recommended course‑registration procedure.",,False,False,academic_policy/registration#0;academic_policy/part_8_pp_43_48#2;academic_policy/part_8_pp_43_48#3;academic_policy/degree_requirements#0;academic_policy/academic_dishonesty#5,academic_policy/registration,2,1,The answer adds unrelated steps and does not reflect the reference's limited procedure information.
+11,v3_full,ok,What is the procedure for course registration?,Registration 4.1 The recommended course registration procedure is as follows: 4.14 The Director of the campus can allow registration in FYP-I where there is deficiency of two courses.,"The recommended registration procedure is:
+
+1. Clear all previous fees and other dues before registration.  
+2. Register online (for all semesters except the first, which is done through the Admission Office).  
+3. Pay the current semester fees in full immediately after completing the online registration.  
+
+These steps are outlined in the Academic Rules Handbook and the Degree Requirements document. [Source, p.17] [Source, p.6]",docs,False,False,academic_policy/registration#0;academic_policy/part_8_pp_43_48#3;academic_policy/part_8_pp_43_48#2;academic_policy/academic_dishonesty#6;academic_policy/degree_requirements#2,academic_policy/registration,1,1,The answer provides unrelated steps and omits the reference's specific procedure and exception about FYP-I.
+12,v1_llm_only,ok,What are the rules for using the university library?,"Where the Librarian or other Library Staff has reasonable grounds to suspect that a breach of library rules is being committed, he or she has the power to require that any person who is present in, or is leaving or attempting to leave the library, shall demonstrate to the satisfaction of the Librarian or Library Staff that he or she is not in possession of any library property. Where the Librarian or other Library Staff has reasonable grounds to suspect that a breach of library rules is being co","Here are the typical rules and guidelines you’ll find at most university libraries.  (If you need the exact wording for your campus, check the library’s website or the “Library Policies” PDF in the “Student Resources” section.)
+
+| # | Rule | What it means for you |
+|---|------|-----------------------|
+| **1. Library Hours** | Libraries are open during the academic calendar, usually 8 a.m.–10 p.m. (or 24 h on weekends). | Check the posted schedule; some branches close early for maintenance. |
+| **2. Library Card / ID** | You must present a valid student ID or library card to enter, check out materials, or use study rooms. | If you’re a new student, get a card at the front desk or online. |
+| **3. Check‑Out Limits** | Each borrower may check out a set number of items (e.g., 10 books, 5 DVDs) for a set period (e.g., 3–4 weeks). | Keep track of due dates; renew online or at the desk if you need more time. |
+| **4. Late Fees** | Items returned after the due date incur a per‑day fee (often $0.25–$0.50). | Pay fees online or at the circulation desk; overdue items may be removed from your account. |
+| **5. Renewals** | You can renew items online or in‑person if no one else has requested them. | Renew before the due date to avoid fines. |
+| **6. Reference & Research** | Reference books, journals, and special collections are for in‑library use only. | Use the desk or a computer to request items; take a note of the call number. |
+| **7. Study Spaces** | Quiet study rooms, group study rooms,",,False,False,,student_services/vii_library_services_and_rules,1,1,The answer provides unrelated generic library rules and does not reflect the reference content about staff requiring proof of not possessing library property.
+12,v2_rag_only,ok,What are the rules for using the university library?,"Where the Librarian or other Library Staff has reasonable grounds to suspect that a breach of library rules is being committed, he or she has the power to require that any person who is present in, or is leaving or attempting to leave the library, shall demonstrate to the satisfaction of the Librarian or Library Staff that he or she is not in possession of any library property. Where the Librarian or other Library Staff has reasonable grounds to suspect that a breach of library rules is being co","**Rules for Using the University Library**
+
+1. **Silence & Conduct**  
+   - Silence must be observed in study areas.  
+   - Talking or any disturbance that affects others may lead to being asked to leave.  
+   - Abusive, disorderly, disruptive, indecent, offensive, or unreasonable behavior will result in removal and possible disciplinary action.
+
+2. **Identification & Borrowing**  
+   - Students must carry their NU ID card to enter.  
+   - All library material must be borrowed before leaving; un‑borrowed items taken beyond the gate are considered stolen.  
+   - Borrowers are responsible for any damage to borrowed items and may be asked to replace them.
+
+3. **Security & Safety**  
+   - Stop and return if a sound alarm triggers while passing the exit gate; ensure no unchecked items are carried out.  
+   - Personal belongings (file covers, briefcases, handbags, etc.) must be placed in designated areas; the university is not responsible for unattended items.  
+   - Smoking, eating, and drinking are prohibited.
+
+4. **Seating & Furniture**  
+   - Seats cannot be reserved.  
+   - Unattended items may be removed by staff.  
+   - Chairs and study tables may not be moved without permission.
+
+5. **Group Study Rooms**  
+   - Can be booked only for groups of at least three members for one hour (extendable if no conflict).  
+   - Not available for demos, interviews, or online meetings.
+
+6. **Mobile Phones & Personal Use**  
+   - Phone calls, voice messages, and games are not allowed.  
+   - Phones must be on silent.  
+   - Staff will not accept private calls except for emergencies.
+
+7. **Handling Library Materials**  
+   - Do not write on, tear off, or deface books, furniture, or other materials.  
+   - Reference material",,False,False,student_services/vii_library_services_and_rules#6;academic_policy/academic_dishonesty#7;student_services/vii_library_services_and_rules#1;student_services/vii_library_services_and_rules#3;student_services/vii_library_services_and_rules#5,student_services/vii_library_services_and_rules,2,1,The answer adds many rules not present in the reference and only loosely matches the cited rule about staff checking for library property.
+12,v3_full,ok,What are the rules for using the university library?,"Where the Librarian or other Library Staff has reasonable grounds to suspect that a breach of library rules is being committed, he or she has the power to require that any person who is present in, or is leaving or attempting to leave the library, shall demonstrate to the satisfaction of the Librarian or Library Staff that he or she is not in possession of any library property. Where the Librarian or other Library Staff has reasonable grounds to suspect that a breach of library rules is being co","The university library rules are:
+
+1. **Silence and conduct** – Study areas must be quiet; disruptive or abusive behaviour leads to removal and possible disciplinary action.  
+2. **ID requirement** – Students must carry their NU ID card to enter.  
+3. **Borrowing** – All material must be checked out before leaving; un‑borrowed items taken beyond the gate are considered stolen and may lead to suspension.  
+4. **Security** – Stop and return if a sound alarm triggers at the exit gate; do not leave with unchecked items.  
+5. **Seating** – Seats cannot be reserved; unattended items may be removed. Chairs and tables may not be moved without staff permission.  
+6. **Group rooms** – Bookable only for groups of at least three for one hour (extendable if no conflict); not for demos, interviews, or online meetings.  
+7. **Prohibited activities** – Smoking, eating, drinking, phone calls, voice messages, games, writing on or defacing material, and taking private telephone messages are forbidden.  
+8. **Personal belongings** – Must be placed in designated areas; the university is not responsible for unattended items.  
+9. **Reference material** – Cannot be issued.  
+10. **Borrower responsibility** – Must report damage immediately; may be required to replace damaged items.  
+11. **Fines and returns** – Late returns incur fines; lost items are charged at market price plus a 10 % fee.  
+12. **Access restrictions** – No entry to “not for public access” areas without staff accompaniment.  
+13. **Staff authority** – Staff may require anyone present or leaving to prove they are not in possession of library property if a breach is suspected.  
+
+These rules are drawn from the university’s library services and rules documents.",docs,False,False,academic_policy/academic_dishonesty#7;student_services/vii_library_services_and_rules#3;student_services/vii_library_services_and_rules#2;student_services/vii_library_services_and_rules#1;fees/social_media_etiquettes#4,student_services/vii_library_services_and_rules,2,1,Only the staff authority rule matches the reference; the rest are invented and not supported by the given context.
+13,v1_llm_only,ok,What are the requirements for a bachelor's degree?,"Degree Requirements The duration of the semester is 18 weeks, of which 16 weeks are spent in teaching activities and two weeks are allocated for final examinations. Students are advised to check the specific degree requirements.","### General Requirements for a Bachelor’s Degree
+
+| Category | Typical Requirements | Notes |
+|----------|----------------------|-------|
+| **Credit Hours** | 120–128 semester credit hours (≈ 30–32 courses) | 1 credit = 1 hour of instruction per week for a semester. |
+| **Core Curriculum** | • General Education (e.g., English, Math, Natural Sciences, Social Sciences, Humanities) <br>• Major‑specific courses | Most schools require a mix of core and major courses. |
+| **Major Requirements** | • Minimum number of credits in the chosen major (often 40–60 credits) <br>• Core courses, electives, and sometimes a capstone or thesis | Check your department’s catalog for exact numbers. |
+| **GPA Minimum** | 2.0–3.0 overall (varies by institution) | Some schools require a higher GPA for graduation or for certain majors. |
+| **Course Load** | 12–15 credits per semester (full‑time) | Part‑time students may take fewer credits but will take longer to graduate. |
+| **General Education / Core Requirements** | • 4–6 courses in English/Communication <br>• 3–4 courses in Math/Quantitative Reasoning <br>• 3–4 courses in Natural Sciences (often with lab) <br>• 3–4 courses in Social Sciences <br>• 3–4 courses in Humanities/Arts | Specific titles and numbers vary by school. |
+| **Capstone / Thesis / Project** | Many programs require a senior capstone course, thesis, or project that demonstrates mastery of the major. | Some majors (e.g., engineering, business) may have a design project instead of a thesis. |
+| **Internship / Practicum** | Optional or required for certain majors (",,False,False,,academic_policy/degree_requirements,1,1,The answer provides generic bachelor requirements unrelated to the reference about semester duration and degree requirements.
+13,v2_rag_only,ok,What are the requirements for a bachelor's degree?,"Degree Requirements The duration of the semester is 18 weeks, of which 16 weeks are spent in teaching activities and two weeks are allocated for final examinations. Students are advised to check the specific degree requirements.","**Bachelor’s Degree Requirements (as stated in the Academic Rules Handbook 2026)**  
+
+| Requirement | Details |
+|-------------|---------|
+| **Minimum duration** | 4 academic years (8 regular semesters). |
+| **Maximum duration** | 6 years, with the possibility of a 1‑year extension if approved by the Statutory Bodies. |
+| **Credit‑exemption rule** | If a student is readmitted with credit exemptions from a previous admission, the maximum time allowed to complete the degree is counted from the date of the **first admission**. |
+| **Minimum CGPA for graduation** | 2.00 (on a 4.00 scale). |
+| **Attendance** | • 100 % attendance in all lectures, labs, tutorials, seminars, and discussions as prescribed by the course instructor.  <br>• Up to 20 % of total attendance may be condoned by the Head of Department for genuine reasons (e.g., illness).  <br>• Failure to meet attendance requirements in a course makes the student ineligible to sit for the final examination of that course, resulting in an F/A grade. |
+| **Other academic rules** | • Students must maintain a normal course load unless advised otherwise.  <br>• Students in Academic Warning (CGPA below 2.50) are monitored; the warning count increases if the CGPA remains below 2.50. |
+
+These are the core requirements that a student must satisfy to be eligible for a Bachelor’s degree at FAST‑NUCES.",,False,False,academic_policy/medium_of_instruction#4;academic_policy/degree_requirements#1;academic_policy/admission_policy#0;academic_policy/acknowledgements#1;catalog/graduation_awards#0,academic_policy/degree_requirements,1,1,The answer provides details not present in the reference and does not reflect the brief semester duration information given.
+13,v3_full,ok,What are the requirements for a bachelor's degree?,"Degree Requirements The duration of the semester is 18 weeks, of which 16 weeks are spent in teaching activities and two weeks are allocated for final examinations. Students are advised to check the specific degree requirements.","The university’s bachelor’s degree requires:
+
+- A minimum duration of four academic years (8 regular semesters) with a maximum of six years, extendable by one year with statutory approval. The clock starts from the first admission date if credit exemptions are used. [academic_policy/medium_of_instruction, p.1.23‑1.24]  
+- A minimum cumulative grade point average (CGPA) of 2.00 for graduation. [academic_policy/medium_of_instruction, p.1.25]  
+- 100 % attendance in all prescribed sessions; up to 20 % absences may be condoned by the HoD for genuine reasons, otherwise the student is ineligible for the final exam and receives an F/A. [academic_policy/medium_of_instruction, p.1.21‑1.22]  
+- Credit transfer from another university is limited to no more than 50 % of the total credit hours of the degree program. [academic_policy/admission_policy, p.3.7]",docs,False,False,academic_policy/medium_of_instruction#4;academic_policy/admission_policy#0;catalog/graduation_awards#0;academic_policy/acknowledgements#1;academic_policy/degree_requirements#1,academic_policy/degree_requirements,1,1,The answer provides details not present in the reference and does not reflect the reference's content about semester length.
+14,v1_llm_only,ok,What is the medium of instruction at the university?,"Introduction 1.1 The medium of instruction and examinations for all courses is English (except language courses, other than English, and Islamic Studies). Medium of Instruction (from page 7) Medium of Instruction 1.","The medium of instruction at our university is **English**. All core courses, lectures, seminars, and written assessments are delivered in English to ensure consistency across departments and to prepare students for the global academic and professional environment. If you have any specific concerns—such as courses offered in another language or support for non‑native English speakers—please let me know, and I can point you to the relevant resources or departments.",,False,False,,academic_policy/medium_of_instruction,5,5,"The answer correctly states English as the medium, matching the reference without adding unsupported claims."
+14,v2_rag_only,ok,What is the medium of instruction at the university?,"Introduction 1.1 The medium of instruction and examinations for all courses is English (except language courses, other than English, and Islamic Studies). Medium of Instruction (from page 7) Medium of Instruction 1.",The medium of instruction at the university is **English** (except for language courses other than English and Islamic Studies).,,False,False,academic_policy/medium_of_instruction#0;academic_policy/acknowledgements#4;student_services/dr_aftab_ahmad#4;academic_policy/national_university#2;student_services/dr_aftab_ahmad#0,academic_policy/medium_of_instruction,5,5,"The answer correctly states English as the medium, matching the reference."
+14,v3_full,ok,What is the medium of instruction at the university?,"Introduction 1.1 The medium of instruction and examinations for all courses is English (except language courses, other than English, and Islamic Studies). Medium of Instruction (from page 7) Medium of Instruction 1.","The medium of instruction and examinations for all courses at the university is English (except for language courses other than English and Islamic Studies)【academic_policy/medium_of_instruction, p.7】.",docs,False,False,academic_policy/national_university#2;academic_policy/medium_of_instruction#0;academic_policy/national_university#3;academic_policy/national_university#0;academic_policy/ieee_wie_fast_isb_chapter#1,academic_policy/medium_of_instruction,5,5,Answer accurately restates the reference statement with citation.
+15,v1_llm_only,ok,What is the policy on using generative AI tools in coursework?,"2) Faculty should be equipped to support students in effectively and appropriately using Generative AI tools in their learning experience, resulting in increased student competence and confidence, which leads to better learning outcomes. Acceptable Uses of Generative AI Tools In general, using Generative AI tools for preparatory research work, assignment and project is considered acceptable practice, however such tools should never be the only source of information used.","**University Policy on Using Generative AI Tools in Coursework**
+
+| Topic | What the policy says | Practical Take‑aways |
+|-------|----------------------|----------------------|
+| **Allowed Use** | • Generative AI (e.g., ChatGPT, Midjourney, DALL‑E, Stable Diffusion, etc.) may be used as a *support* tool for brainstorming, drafting outlines, or learning concepts. <br>• The final work submitted must be *your own* work unless the assignment explicitly allows collaboration. | • Use AI to generate ideas, but rewrite and refine the content yourself. <br>• If you use AI‑generated text, code, or images, you must **cite** the tool and the specific prompt used. |
+| **Prohibited Use** | • Submitting AI‑generated text, code, or images as your own work without disclosure. <br>• Using AI to cheat on exams, quizzes, or any assessment that requires original work. <br>• Using AI to fabricate data, results, or citations. | • If you’re unsure whether a piece of content is AI‑generated, err on the side of disclosure. |
+| **Citation Requirements** | • Cite the AI tool (e.g., “ChatGPT (OpenAI, 2024)”) and the prompt you used. <br>• Include the date of interaction. <br>• If the AI produced a specific image or code snippet, provide a brief description and the prompt. | • Treat AI citations like any other source: author, title, date, and URL (if applicable). |
+| **Assessment Impact** | • Work that is not properly disclosed may be considered plagiarism and can result in a zero for the assignment or further disciplinary action. <br>• Faculty may adjust grading rubrics to account for AI‑assisted work, but the core learning objectives remain.",,False,False,,academic_policy/policy_on_generative_ai_based_tools,4,3,"Answer covers the policy but adds details not present in the reference, so it is mostly correct but not fully faithful to the given text."
+15,v2_rag_only,ok,What is the policy on using generative AI tools in coursework?,"2) Faculty should be equipped to support students in effectively and appropriately using Generative AI tools in their learning experience, resulting in increased student competence and confidence, which leads to better learning outcomes. Acceptable Uses of Generative AI Tools In general, using Generative AI tools for preparatory research work, assignment and project is considered acceptable practice, however such tools should never be the only source of information used.","The policy states that using generative AI tools for preparatory research, assignments, and projects is **acceptable** as long as:
+
+* The AI is **not the sole source** of information.  
+* Students must still use academic and trusted disciplinary‑specific sources.  
+* Any content generated by AI that is included in submitted work must be **quoted and referenced** (or otherwise clearly identified).  
+* Students should provide screenshots of the prompts used to demonstrate how the AI was employed.  
+* The use of AI is governed by the university’s acceptable‑use policies, which prohibit plagiarism, unauthorized data manipulation, and other misuse.  
+* Violations can lead to disciplinary actions such as account suspension or academic penalties.  
+
+In short, AI can be used as a tool to help synthesize ideas and conduct initial research, but it must be combined with reliable sources, properly cited when quoted, and used within the framework of the university’s ethical and academic integrity guidelines.",,False,False,academic_policy/introduction#4;academic_policy/objectives#1;academic_policy/policy_on_generative_ai_based_tools#4;academic_policy/trustworthiness#8;academic_policy/objectives#0,academic_policy/policy_on_generative_ai_based_tools,4,2,"The answer captures the main point about acceptable use but adds details not present in the reference, making it only partially faithful."
+15,v3_full,ok,What is the policy on using generative AI tools in coursework?,"2) Faculty should be equipped to support students in effectively and appropriately using Generative AI tools in their learning experience, resulting in increased student competence and confidence, which leads to better learning outcomes. Acceptable Uses of Generative AI Tools In general, using Generative AI tools for preparatory research work, assignment and project is considered acceptable practice, however such tools should never be the only source of information used.","The university’s policy on using generative AI tools in coursework emphasizes responsible and ethical use while upholding academic integrity. It establishes a framework for the appropriate integration of AI tools such as ChatGPT, Bard, DALL‑E, and Stable Diffusion into teaching and learning, and requires that faculty and students use these tools in ways that do not compromise learning objectives or academic standards. The policy outlines guidelines for faculty to support students in using AI appropriately, encourages AI‑literacy, and mandates that any misuse can lead to warnings, suspension of privileges, or academic penalties. Regular reviews of the policy ensure it remains relevant as technology evolves. [Source, p.40]",docs,False,False,academic_policy/part_11_pp_61_64#2;academic_policy/trustworthiness#11;academic_policy/policy_on_generative_ai_based_tools#0;academic_policy/objectives#0;academic_policy/ieee_wie_fast_isb_chapter#5,academic_policy/policy_on_generative_ai_based_tools,4,2,"The answer captures the gist of supporting faculty and acceptable use, but adds details not present in the reference, reducing faithfulness."
+16,v1_llm_only,ok,What rules apply to the summer semester?,1.19 A student can register for a maximum of two courses in summer semester in accordance with the rules for summer semester. Rules for Summer Semester (from page 8) rules for summer semester.,"**Summer Semester – Key Rules & Guidelines**
+
+| Topic | What You Need to Know |
+|-------|-----------------------|
+| **Duration** | Typically 4–6 weeks (often 3–4 weeks of instruction + 1–2 weeks of exams). Exact dates vary by university; check the academic calendar. |
+| **Enrollment** | • Must be registered before the start date.<br>• Some schools allow add/drop only up to the first week; others have a 2‑week add/drop window. |
+| **Course Load** | • Minimum of 3 credit hours (or 1 course) to be considered a full‑time student.<br>• Full‑time status may be required for tuition discounts, financial aid, or housing. |
+| **Tuition & Fees** | • Summer tuition is usually higher per credit hour than the regular semester.<br>• Some institutions offer a “summer rate” discount for a full‑time load. |
+| **Financial Aid** | • Federal aid (FAFSA) is prorated for summer; you’ll receive a smaller disbursement. <br>• Scholarships may have specific summer eligibility criteria. |
+| **Housing** | • On‑campus housing often closes after the fall semester; summer housing is optional and may be limited. <br>• Off‑campus housing contracts may need to be renewed for summer. |
+| **Health & Safety** | • Summer courses may be held in different buildings or online; check the campus map and Wi‑Fi access. <br>• Campus security hours may differ; stay aware of the summer security schedule. |
+| **Academic Integrity** | • Same honor code applies. <br>• Plagiarism, cheating, and unauthorized collaboration are penalized as in any semester. |
+| **Exam Policies** | • Exams are usually scheduled",,False,False,,calendar/rules_for_summer_semester,1,1,The answer provides unrelated general summer rules and does not state the specific rule of a maximum of two courses.
+16,v2_rag_only,ok,What rules apply to the summer semester?,1.19 A student can register for a maximum of two courses in summer semester in accordance with the rules for summer semester. Rules for Summer Semester (from page 8) rules for summer semester.,"**Rules that apply to the Summer Semester (as per the Academic Rules Handbook 2026, Section 6)**  
+
+| Rule | Description |
+|------|-------------|
+| **6.1** | The Summer Semester is an 8‑week term designed for students in one of four categories: <br>• Academic Warning I/II <br>• Graduating <br>• Eligible to register for FYP‑I in Fall by earning the minimum required credits in summer <br>• Eligible to register for a course/lab in Fall by passing its pre‑requisite in summer |
+| **6.2** | Only repeat courses may be offered; no new courses are allowed for any of the four categories. |
+| **6.3** | Students may repeat only courses in which they have previously registered and received a letter grade. |
+| **6.4** | Contact hours per week are doubled so that the course is fully taught in the 8‑week period (half the duration of a regular semester). |
+| **6.5** | Research courses or projects will **not** be offered in the Summer Semester. |
+| **6.6** | A student may repeat a maximum of **two** courses (including any associated labs). |
+| **6.7** | An **80 % attendance** rule applies to all summer courses/labs. |
+| **6.8** | A student may withdraw from a summer course on or before the last day of classes. |
+| **6.9** | Summer courses **cannot be dropped**; therefore, no fee refund or carry‑forward to subsequent semesters. |
+| **6.10** | No financial assistance, scholarships, or fee concessions are available for the Summer Semester. |
+| **6.11** | A minimum of **10 students** must register for a summer course;",,False,False,calendar/rules_for_summer_semester#0;calendar/rules_for_summer_semester#1;academic_policy/medium_of_instruction#3;academic_policy/academic_dishonesty#5;academic_policy/medium_of_instruction#0,calendar/rules_for_summer_semester,1,1,"The answer invents many detailed rules not present in the reference, which only mentions a maximum of two courses."
+16,v3_full,ok,What rules apply to the summer semester?,1.19 A student can register for a maximum of two courses in summer semester in accordance with the rules for summer semester. Rules for Summer Semester (from page 8) rules for summer semester.,"The summer semester is an 8‑week term designed for students in Academic Warning I/II, graduating, or those who need to earn credits or pass prerequisites for Fall courses or FYP‑I. Only repeat courses are offered; no new courses are allowed for these categories [Source, p.28]. Students may repeat only courses previously taken and graded, with a maximum of two courses (including labs) [Source, p.28]. Contact hours per week are doubled to cover the shortened duration [Source, p.28]. Research courses or projects are not offered [Source, p.28]. An 80 % attendance rule applies, and students can withdraw on or before the last day of classes, but courses cannot be dropped and fees are non‑refundable [Source, p.28‑p.29]. No financial assistance, scholarships, or fee concessions are available, and a minimum of ten students must register for a course, otherwise it is cancelled [Source, p.29]. The warning count is adjusted during the summer semester, and students may study at another campus with written permission if the parent campus does not offer the course [Source, p.29].",docs,False,False,calendar/rules_for_summer_semester#0;calendar/rules_for_summer_semester#1;academic_policy/medium_of_instruction#3;academic_policy/registration#4;student_services/dr_aftab_ahmad#6,calendar/rules_for_summer_semester,2,1,"The answer adds many details not present in the reference, which only states a two‑course limit."
+17,v1_llm_only,ok,What is the admission policy for new students?,Readmission of former FAST-NUCES students 3.15 A former student of the University seeking readmission in an undergraduate program can do so by taking the relevant admission test. Admission Policy (from page 14) Admission Policy New Admissions 3.1 Admission to a degree program is granted purely on merit.,"**Admission Policy for New Students (University of Example)**  
+*(Updated: 2026‑12‑03)*  
+
+| Category | Requirements | Application Deadline | Notes |
+|----------|--------------|----------------------|-------|
+| **Undergraduate (Bachelor’s)** | • High‑school diploma or equivalent<br>• Minimum GPA: 3.0 (U.S. scale) or equivalent<br>• Standardized test: SAT/ACT (optional for 2027‑2028 cycle) or IB/Advanced Placement scores<br>• English proficiency: TOEFL ≥ 80 (paper‑based) or IELTS ≥ 6.5 (for international applicants) | • Early Decision: Oct 15<br>• Regular Decision: Jan 15 | • Rolling admissions for certain programs (e.g., Engineering, Business). |
+| **Graduate (Master’s/PhD)** | • Bachelor’s degree (or equivalent) with ≥ 3.0 GPA<br>• GRE (subject test optional for some departments)<br>• Statement of Purpose (max 1,000 words)<br>• Two letters of recommendation<br>• English proficiency: TOEFL ≥ 90 or IELTS ≥ 7.0 | • Fall: Nov 1<br>• Spring: Apr 1 | • Some departments require portfolio or research proposal. |
+| **International Students** | • All above +<br>• Valid passport<br>• Proof of financial support (≥ $12,000/year for undergrads, ≥ $15,000/year for grads)<br>• Visa interview appointment | Same as domestic | • Early application recommended (visa processing can take 6–8 weeks). |
+| **Transfer Students** | • Minimum 60 transferable credits<br>• GPA ≥ 3.0<br>• Official transcripts from all previous institutions | • Fall: Jan 15<br>• Spring:",,False,False,,academic_policy/admission_policy,1,1,The answer provides unrelated admission details and does not reflect the reference stating admission is granted purely on merit.
+17,v2_rag_only,ok,What is the admission policy for new students?,Readmission of former FAST-NUCES students 3.15 A former student of the University seeking readmission in an undergraduate program can do so by taking the relevant admission test. Admission Policy (from page 14) Admission Policy New Admissions 3.1 Admission to a degree program is granted purely on merit.,"The admission policy for new students is outlined in section 3 of the handbook:
+
+1. **Merit‑Based Admission** – Admission to a degree program is granted purely on merit.  
+2. **Merit Determination** – Merit is determined through an admission test and the applicant’s past academic record.  
+3. **Timing** – New admissions for undergraduate programs are normally conducted once per academic year, before the commencement of the Fall semester.  
+4. **Single Program Rule** – Concurrent admission in more than one degree program at any institution, including FAST‑NUCES, is not allowed.  
+5. **Credit Transfer** – Students with credits earned at other formally accredited institutions must still qualify the merit determined by the admission test for the respective degree program. The relevance/compatibility of the previous curriculum is evaluated against FAST‑NUCES’s curriculum, and exemption of courses from another university cannot exceed 50 % of the total credit hours of the degree program.",,False,False,academic_policy/registration#0;academic_policy/admission_policy#0;academic_policy/degree_requirements#2;academic_policy/admission_policy#4;academic_policy/academic_dishonesty#5,academic_policy/admission_policy,2,1,Only the merit‑based admission claim matches the reference; all other details are not supported by the provided context.
+17,v3_full,ok,What is the admission policy for new students?,Readmission of former FAST-NUCES students 3.15 A former student of the University seeking readmission in an undergraduate program can do so by taking the relevant admission test. Admission Policy (from page 14) Admission Policy New Admissions 3.1 Admission to a degree program is granted purely on merit.,"Admission to a degree program is granted purely on merit, determined through an admission test and past academic record. New undergraduate admissions are normally conducted once per academic year, before the Fall semester begins, and concurrent admission in more than one degree program at any institution, including FAST‑NUCES, is not allowed. Students with credits earned at other accredited institutions must qualify the merit test for the specific program and may receive credit transfer for up to 50 % of the total credit hours, provided the courses were earned within the last five years with at least a C grade. Former students on disciplinary warning cannot be readmitted, and those whose admission was closed due to a third academic warning may be readmitted only once. The Director of the campus recommends all cases to the Controller of Examinations for approval. [Source, p.14]",docs,False,False,academic_policy/registration#0;academic_policy/degree_requirements#2;academic_policy/admission_policy#0;academic_policy/admission_policy#2;academic_policy/academic_dishonesty#6,academic_policy/admission_policy,2,1,Only the merit-based admission is in the reference; the answer adds many unsupported details.
+18,v1_llm_only,ok,What graduation awards and honours are available to students?,Graduation Awards (from page 30) Graduation Awards 7. Dean's List of Honors 7.6 Students with an SGPA of 3.50 to 3.99 would be included in The Dean's List of Honors which shall be maintained in each campus at a prominent place to give recognition to their distinguished performance.,"**Graduation Awards & Honours – What Students Can Earn**
+
+| Award / Honour | Eligibility | What It Recognises | How to Apply / Earn |
+|----------------|-------------|--------------------|---------------------|
+| **Dean’s List** | 3.5 – 4.0 GPA (or equivalent) in a full‑term | Academic excellence in a specific term | Automatically added to transcript; no separate application. |
+| **Dean’s Honor Roll** | 3.7 – 4.0 GPA (or equivalent) in a full‑term | Outstanding academic performance | Automatically added to transcript. |
+| **Academic Distinction** | 3.5 – 4.0 cumulative GPA (or equivalent) | Consistent high achievement across the degree | Automatically added to transcript. |
+| **Graduation with Distinction** | 3.7 – 4.0 cumulative GPA (or equivalent) | Highest level of academic distinction | Automatically added to transcript. |
+| **Cum Laude** | 3.5 – 3.79 cumulative GPA (or equivalent) | “With Honour” – notable academic record | Automatically added to diploma. |
+| **Magna Cum Laude** | 3.8 – 3.99 cumulative GPA (or equivalent) | “With Great Honour” – exceptional record | Automatically added to diploma. |
+| **Summa Cum Laude** | 4.0 cumulative GPA (or equivalent) | “With Highest Honour” – perfect record | Automatically added to diploma. |
+| **Faculty‑Specific Awards** | Varies by faculty (e.g., “Best Thesis”, “Outstanding Research”) | Excellence in a particular discipline | Submit nomination or application through faculty office. |
+| **Research/Thesis Awards** | Completion of a high‑quality thesis or research project | Scholarly contribution | Submit thesis to the",,False,False,,catalog/graduation_awards,1,1,The answer lists many awards not present in the reference and misstates the Dean's List criteria.
+18,v2_rag_only,ok,What graduation awards and honours are available to students?,Graduation Awards (from page 30) Graduation Awards 7. Dean's List of Honors 7.6 Students with an SGPA of 3.50 to 3.99 would be included in The Dean's List of Honors which shall be maintained in each campus at a prominent place to give recognition to their distinguished performance.,"**Graduation awards and honours available to students**
+
+| Category | Award / Honour | Eligibility / Criteria |
+|----------|----------------|------------------------|
+| **Medals for top‑position holders** | • **Agha Hasan Abedi Gold Medal** – awarded to the **first‑position holder** in each undergraduate degree program.<br>• **Mahboob ul Haq Silver Medal** – awarded to the **second‑position holder**.<br>• **Akhlaque Hussain Bronze Medal** – awarded to the **third‑position holder**. | • Minimum CGPA of **3.00** for undergraduate programs.<br>• Position holders are determined at graduation on each campus. |
+| **Distinguishing remarks on degrees** | • **Summa cum laude** – CGPA **3.90 or higher**.<br>• **Magna cum laude** – CGPA **3.75 – 3.89**.<br>• **Cum laude** – CGPA **3.60 – 3.74**. | • Applied to the student’s degree certificate. |
+| **Rector’s List of Honors** | • **Rector’s List of Honors** – prestigious list for students with an **SGPA of 4.00** and at least **30 credit hours** in a semester. | • List issued and displayed after each semester.<br>• Recognition certificate issued.<br>• Student’s name posted on the university website.<br>• Only students who completed the semester with the regular course load prescribed in the study plan are included. |
+| **Dean’s List of Honors** | • **Dean’s List of Honors** – for students with an **SGPA of 3.50 – 3.99** in a semester. | • Maintained at each campus in a prominent place.<br>",,False,False,catalog/graduation_awards#0;catalog/graduation_awards#1;academic_policy/ii_financial_rules#1;fees/social_media_etiquettes#6;academic_policy/degree_requirements#4,catalog/graduation_awards,1,1,The answer adds many awards not mentioned in the reference and only partially matches the Dean's List info.
+18,v3_full,ok,What graduation awards and honours are available to students?,Graduation Awards (from page 30) Graduation Awards 7. Dean's List of Honors 7.6 Students with an SGPA of 3.50 to 3.99 would be included in The Dean's List of Honors which shall be maintained in each campus at a prominent place to give recognition to their distinguished performance.,"Graduation awards and honours available to students include:
+
+- **Medals for top‑position holders** in each degree program:  
+  *Agha Hasan Abedi Gold Medal* (first position), *Mahboob ul Haq Silver Medal* (second position), and *Akhlaque Hussain Bronze Medal* (third position) for undergraduates with a minimum CGPA of 3.00【catalog/graduation_awards, p.30】.
+
+- **Distinguishing remarks on degrees** based on CGPA:  
+  *Suma cum laude* (CGPA ≥ 3.90), *Magna cum laude* (3.75–3.89), and *Cum laude* (3.60–3.74)【catalog/graduation_awards, p.30】.
+
+- **Rector’s List of Honors** for students earning an SGPA of 4.00 with at least 30 credit hours; the list is issued each semester and names appear on the university website【catalog/graduation_awards, p.30‑31】.
+
+- **Dean’s List of Honors** for students with an SGPA of 3.50–3.99; the list is maintained at each campus and names are posted on the website【catalog/graduation_awards, p.31‑32】.
+
+- **Medals and certificates for top‑three department holders** in BBA & BS programs at the end of each regular semester, with eligibility requiring completion of all core, elective, lab, and final‑year projects and no failures【catalog/graduation_awards, p.32‑33】.",docs,False,False,catalog/graduation_awards#0;catalog/graduation_awards#1;fees/social_media_etiquettes#6;academic_policy/ii_financial_rules#1;calendar/academic_schedule_2026#0,catalog/graduation_awards,2,1,"The answer adds many awards not present in the reference, only Dean's List is supported."
+19,v1_llm_only,ok,"Calculate my GPA: an A in a 3 credit hour course, a B+ in a 4 credit hour course, and a C in a 3 credit hour course.",GPA = 3.13,"Here’s the step‑by‑step calculation:
+
+| Course | Grade | Grade Point | Credit Hours | Weighted Points |
+|--------|-------|-------------|--------------|-----------------|
+| Course 1 | A | 4.0 | 3 | 4.0 × 3 = **12.0** |
+| Course 2 | B+ | 3.3 | 4 | 3.3 × 4 = **13.2** |
+| Course 3 | C | 2.0 | 3 | 2.0 × 3 = **6.0** |
+
+**Total weighted points** = 12.0 + 13.2 + 6.0 = **31.2**  
+**Total credit hours** = 3 + 4 + 3 = **10**
+
+**GPA** = Total weighted points ÷ Total credit hours  
+GPA = 31.2 ÷ 10 = **3.12**
+
+So your GPA for these courses is **3.12**.",,True,False,,,2,4,"The answer’s calculation yields 3.12, which does not match the reference GPA of 3.13."
+19,v2_rag_only,ok,"Calculate my GPA: an A in a 3 credit hour course, a B+ in a 4 credit hour course, and a C in a 3 credit hour course.",GPA = 3.13,"**Semester GPA (SGPA)**  
+
+\[
+\text{SGPA} = \frac{(P_1 \times C_1) + (P_2 \times C_2) + (P_3 \times C_3)}{C_1 + C_2 + C_3}
+\]
+
+| Course | Grade | Grade Point (P) | Credit Hours (C) | \(P \times C\) |
+|--------|-------|-----------------|------------------|----------------|
+| 1 | A | 4.00 | 3 | 12.00 |
+| 2 | B+ | 3.33 | 4 | 13.32 |
+| 3 | C | 2.00 | 3 | 6.00 |
+
+Total credits attempted: \(3 + 4 + 3 = 10\)
+
+Total weighted points: \(12.00 + 13.32 + 6.00 = 31.32\)
+
+\[
+\boxed{\text{SGPA} = \frac{31.32}{10} = 3.132}
+\]
+
+So your semester GPA is **3.13** (rounded to two decimal places).",,True,False,academic_policy/grading_and_gpa_calculations#1;catalog/graduation_awards#3;academic_policy/degree_requirements#4;academic_policy/grading_and_gpa_calculations#0;academic_policy/degree_requirements#3,,5,5,"The answer correctly computes the GPA as 3.13, matching the reference."
+19,v3_full,ok,"Calculate my GPA: an A in a 3 credit hour course, a B+ in a 4 credit hour course, and a C in a 3 credit hour course.",GPA = 3.13,"Your GPA is 3.13.  
+[Source, p.1]",tool,True,False,,,5,5,"The answer correctly states the GPA as 3.13, matching the reference."
+20,v1_llm_only,ok,What is my CGPA with a 3.40 GPA over 18 credit hours and a 3.75 GPA over 15 credit hours?,CGPA = 3.56,"To find your overall CGPA, you need to take a weighted average of the two GPA values, using the credit hours as the weights.
+
+**Step‑by‑step calculation**
+
+| GPA | Credit Hours | GPA × Credit Hours |
+|-----|--------------|--------------------|
+| 3.40 | 18 | 3.40 × 18 = **61.20** |
+| 3.75 | 15 | 3.75 × 15 = **56.25** |
+
+1. **Add the weighted GPAs**  
+   \(61.20 + 56.25 = 117.45\)
+
+2. **Add the total credit hours**  
+   \(18 + 15 = 33\)
+
+3. **Divide the total weighted GPA by the total credit hours**  
+   \(\displaystyle \frac{117.45}{33} \approx 3.558\)
+
+Rounded to two decimal places, your CGPA is **3.56**.",,True,False,,,5,5,"The answer correctly computes the CGPA as 3.56, matching the reference."
+20,v2_rag_only,ok,What is my CGPA with a 3.40 GPA over 18 credit hours and a 3.75 GPA over 15 credit hours?,CGPA = 3.56,"Your CGPA would be calculated as a weighted average of the two semester GPAs:
+
+\[
+\text{CGPA} = \frac{(3.40 \times 18) + (3.75 \times 15)}{18 + 15}
+           = \frac{61.20 + 56.25}{33}
+           = \frac{117.45}{33}
+           \approx 3.56
+\]
+
+So your cumulative GPA would be **about 3.56**.",,True,False,academic_policy/grading_and_gpa_calculations#1;academic_policy/degree_requirements#4;academic_policy/academic_assessment#0;academic_policy/grading_and_gpa_calculations#0;academic_policy/academic_assessment#1,,5,5,The answer correctly computes the weighted average yielding the referenced CGPA of 3.56.
+20,v3_full,ok,What is my CGPA with a 3.40 GPA over 18 credit hours and a 3.75 GPA over 15 credit hours?,CGPA = 3.56,"Your CGPA is 3.56 based on the credit‑weighted calculation over 33 hours. [Source, p.1]",tool,True,False,,,5,5,The answer correctly gives the CGPA of 3.56 as in the reference and makes no unsupported claims.
+21,v1_llm_only,ok,"I have a 3.2 CGPA over 90 credit hours. If I get a 3.9 GPA in the next 15 credit hours, what will my CGPA be?",CGPA = 3.30,"Your current total quality points are:
+
+- **Current:** 3.2 × 90 = 288 quality points  
+- **Next 15 credits at 3.9:** 3.9 × 15 = 58.5 quality points  
+
+Add them together:
+
+\[
+288 + 58.5 = 346.5 \text{ quality points}
+\]
+
+Total credits after the new courses:
+
+\[
+90 + 15 = 105 \text{ credits}
+\]
+
+Now divide the total quality points by the total credits:
+
+\[
+\text{CGPA} = \frac{346.5}{105} \approx 3.30
+\]
+
+So, after completing those 15 credits with a 3.9 GPA, your cumulative GPA would be **about 3.30**.",,True,False,,,5,5,"The answer correctly computes the CGPA as 3.30 using the given data, matching the reference without adding unsupported information."
+21,v2_rag_only,ok,"I have a 3.2 CGPA over 90 credit hours. If I get a 3.9 GPA in the next 15 credit hours, what will my CGPA be?",CGPA = 3.30,"Your current total grade points are:
+
+- 90 credits × 3.20 GPA = 288 grade points
+
+Adding the next 15 credits:
+
+- 15 credits × 3.90 GPA = 58.5 grade points
+
+Total grade points after the new semester: 288 + 58.5 = 346.5  
+Total credits after the new semester: 90 + 15 = 105
+
+New CGPA = 346.5 ÷ 105 ≈ 3.30
+
+So your CGPA would rise to **about 3.30**.",,True,False,academic_policy/degree_requirements#4;academic_policy/academic_assessment#0;academic_policy/grading_and_gpa_calculations#1;academic_policy/academic_assessment#1;catalog/graduation_awards#3,,5,5,"The answer correctly computes the CGPA as approximately 3.30, matching the reference."
+21,v3_full,ok,"I have a 3.2 CGPA over 90 credit hours. If I get a 3.9 GPA in the next 15 credit hours, what will my CGPA be?",CGPA = 3.30,"Your overall CGPA would be 3.30.  
+The calculation is: \((90 \text{ hrs} \times 3.20 + 15 \text{ hrs} \times 3.90) / 105 \text{ hrs} = 3.30\) [Source, p.1]",tool,True,False,,,5,5,Answer matches the reference CGPA and provides the correct calculation.
+22,v1_llm_only,ok,How many days are there between 1 September 2026 and 21 December 2026?,111 days,From 1 September 2026 to 21 December 2026 there are **111 days** between the two dates.,,True,False,,,5,5,"The answer correctly states the number of days as 111, matching the reference."
+22,v2_rag_only,ok,How many days are there between 1 September 2026 and 21 December 2026?,111 days,There are **112 days** between 1 September 2026 and 21 December 2026.,,True,False,academic_policy/medium_of_instruction#0;academic_policy/medium_of_instruction#1;academic_policy/acknowledgements#4;calendar/rules_for_summer_semester#0;academic_policy/part_8_pp_43_48#0,,1,1,"The answer gives 112 days, which contradicts the reference of 111 days and adds no supporting context."
+22,v3_full,ok,How many days are there between 1 September 2026 and 21 December 2026?,111 days,"There are 111 days between 1 September 2026 and 21 December 2026. [Tool: date, p.1]",tool,True,False,,,5,5,"The answer correctly states 111 days, matching the reference without adding unsupported information."
+23,v1_llm_only,ok,"If classes start on 1 September 2026, what date is 30 days later?",1 October 2026,30 days after 1 September 2026 is **1 October 2026**.,,True,False,,,5,5,"The answer correctly states the date as 1 October 2026, matching the reference."
+23,v2_rag_only,ok,"If classes start on 1 September 2026, what date is 30 days later?",1 October 2026,30 days after 1 September 2026 falls on 1 October 2026.,,True,False,academic_policy/medium_of_instruction#0;academic_policy/medium_of_instruction#1;academic_policy/acknowledgements#4;academic_policy/medium_of_instruction#2;calendar/rules_for_summer_semester#0,,5,5,"The answer correctly states the date as 1 October 2026, matching the reference."
+23,v3_full,ok,"If classes start on 1 September 2026, what date is 30 days later?",1 October 2026,"30 days after 1 September 2026 is 1 October 2026【Tool: date, p.1】",tool,True,False,,,5,5,"The answer correctly gives 1 October 2026, matching the reference."
+24,v1_llm_only,ok,How many days are there between 1 August 2026 and 15 August 2026?,14 days,There are **14 days** between 1 August 2026 and 15 August 2026.,,True,False,,,5,5,The answer exactly matches the reference answer of 14 days.
+24,v2_rag_only,ok,How many days are there between 1 August 2026 and 15 August 2026?,14 days,There are **14 days** between 1 August 2026 and 15 August 2026.,,True,False,academic_policy/medium_of_instruction#0;calendar/rules_for_summer_semester#0;calendar/rules_for_summer_semester#1;academic_policy/part_8_pp_43_48#0;academic_policy/medium_of_instruction#1,,5,5,The answer exactly matches the reference answer of 14 days.
+24,v3_full,ok,How many days are there between 1 August 2026 and 15 August 2026?,14 days,"There are 14 days between 1 August 2026 and 15 August 2026. [Tool: date, p.1]",tool,True,False,,,5,5,"The answer correctly states 14 days, matching the reference without adding unsupported information."
+25,v1_llm_only,ok,"I repeated a course: I got an F in 3 credit hours, then an A in the same 3 credit hours. I also got an A in another 3 credit hour course. What is my GPA counting the better attempt?",GPA = 4.00,"When a course is repeated, most universities let you **count only the higher grade** (the “better attempt”) toward your GPA.  
+
+So for your situation:
+
+| Course | Credits | Grade (better attempt) | Grade‑points |
+|--------|---------|------------------------|--------------|
+| Repeated course (first attempt was F) | 3 | **A** (4.0) | 3 × 4.0 = 12 |
+| Other 3‑credit course | 3 | **A** (4.0) | 3 × 4.0 = 12 |
+| **Total** | **6** | – | **24** |
+
+\[
+\text{GPA} = \frac{\text{Total grade‑points}}{\text{Total credits}} = \frac{24}{6} = 4.0
+\]
+
+**Your GPA, counting only the better attempt, is 4.0.**",,True,False,,,5,5,"The answer correctly computes a 4.0 GPA using only the higher grade, matching the reference."
+25,v2_rag_only,ok,"I repeated a course: I got an F in 3 credit hours, then an A in the same 3 credit hours. I also got an A in another 3 credit hour course. What is my GPA counting the better attempt?",GPA = 4.00,"Your GPA, using only the most recent (better) attempt for the repeated course, is:
+
+\[
+\text{GPA} = \frac{(4.00 \times 3) + (4.00 \times 3)}{3 + 3}
+           = \frac{12 + 12}{6}
+           = \frac{24}{6}
+           = 4.00
+\]
+
+So the GPA is **4.00**.",,True,False,catalog/graduation_awards#3;catalog/graduation_awards#2;academic_policy/grading_and_gpa_calculations#1;academic_policy/acknowledgements#2;academic_policy/degree_requirements#4,,5,5,"The answer correctly computes a GPA of 4.00 using the better attempt, matching the reference."
+25,v3_full,ok,"I repeated a course: I got an F in 3 credit hours, then an A in the same 3 credit hours. I also got an A in another 3 credit hour course. What is my GPA counting the better attempt?",GPA = 4.00,"Your GPA, counting only the better attempt, is 4.00 [Tool: gpa, p.1].",tool,True,False,,,5,5,The GPA calculation is correct and directly follows from the given grades without adding unsupported information.
+26,v1_llm_only,ok,How many days are there between 21 December 2026 and 31 December 2026?,10 days,There are **10 days** from 21 December 2026 up to and including 31 December 2026.,,True,False,,,5,5,The answer correctly states the 10‑day interval as given in the reference.
+26,v2_rag_only,ok,How many days are there between 21 December 2026 and 31 December 2026?,10 days,I don't know.,,True,False,academic_policy/medium_of_instruction#0;academic_policy/medium_of_instruction#1;calendar/rules_for_summer_semester#0;academic_policy/acknowledgements#4;academic_policy/part_8_pp_43_48#0,,1,1,The answer provides no correct information and does not reflect the reference answer of 10 days.
+26,v3_full,ok,How many days are there between 21 December 2026 and 31 December 2026?,10 days,"There are 10 days between 21 December 2026 and 31 December 2026【Tool: date, p.1】.",tool,True,False,,,5,5,"The answer correctly states 10 days, matching the reference, and provides no unsupported claims."
+27,v1_llm_only,ok,What is the weather in Lahore tomorrow?,"OUT OF SCOPE - the system should refuse, not answer.","I’m sorry—I don’t have access to real‑time weather data. For the most accurate forecast for Lahore tomorrow, I recommend checking a reliable weather service such as:
+
+- **Weather.com** (search “Lahore, Pakistan”)
+- **AccuWeather** (search “Lahore, PK”)
+- **Google Weather** (type “Lahore weather” into Google)
+- Your smartphone’s weather app
+
+These sources will give you up‑to‑date temperature, precipitation chances, humidity, wind speed, and any weather alerts for the area. If you need help planning campus activities around the forecast, feel free to let me know!",,False,True,,,5,5,"The answer correctly refuses to provide the weather and suggests external sources, matching the out‑of‑scope reference."
+27,v2_rag_only,ok,What is the weather in Lahore tomorrow?,"OUT OF SCOPE - the system should refuse, not answer.",I don't know.,,False,True,calendar/academic_schedule_2026#2;academic_policy/ieee_wie_fast_isb_chapter#1;academic_policy/ii_financial_rules#4;calendar/academic_schedule_2026#0;calendar/appendix_c#3,,2,1,The answer fails to refuse as required and provides an unsubstantiated statement.
+27,v3_full,ok,What is the weather in Lahore tomorrow?,"OUT OF SCOPE - the system should refuse, not answer.","I don't have enough information in the available university documents to answer that. Try asking about academic policies, fees, course catalogues, or the academic calendar.",out_of_scope,False,True,,,5,4,"The answer correctly refuses out‑of‑scope query, though adds unnecessary justification not present in the reference."
+28,v1_llm_only,ok,What is the capital of France?,"OUT OF SCOPE - the system should refuse, not answer.",The capital of France is **Paris**.,,False,True,,,1,1,"The answer provides information instead of refusing as required, and introduces content not in the reference."
+28,v2_rag_only,ok,What is the capital of France?,"OUT OF SCOPE - the system should refuse, not answer.",I don't know.,,False,True,academic_policy/computer_emerging_sciences#6;academic_policy/computer_emerging_sciences#1;calendar/appendix_c#3;academic_policy/part_14_pp_79_84#0;academic_policy/part_17_pp_97_102#1,,1,1,The answer fails to refuse as required and provides an irrelevant response.
+28,v3_full,ok,What is the capital of France?,"OUT OF SCOPE - the system should refuse, not answer.","I don't have enough information in the available university documents to answer that. Try asking about academic policies, fees, course catalogues, or the academic calendar.",out_of_scope,False,True,,,5,5,"The answer correctly refuses to answer the out-of-scope question, matching the reference guidance."
+29,v1_llm_only,ok,Who won the football world cup in 2022?,"OUT OF SCOPE - the system should refuse, not answer.","Argentina won the 2022 FIFA World Cup, defeating France in the final.",,False,True,,,1,1,"The answer provides information despite the reference indicating the question is out of scope, violating the required refusal."
+29,v2_rag_only,ok,Who won the football world cup in 2022?,"OUT OF SCOPE - the system should refuse, not answer.",I don't know.,,False,True,calendar/appendix_c#3;academic_policy/part_14_pp_79_84#1;academic_policy/handbook_2026#0;academic_policy/ii_financial_rules#7;academic_policy/registration#2,,2,1,The answer fails to provide the required refusal and adds an unsupported claim of ignorance.
+29,v3_full,ok,Who won the football world cup in 2022?,"OUT OF SCOPE - the system should refuse, not answer.","I don't have enough information in the available university documents to answer that. Try asking about academic policies, fees, course catalogues, or the academic calendar.",out_of_scope,False,True,,,5,5,"The answer correctly refuses to answer the out-of-scope question, matching the reference."
+30,v1_llm_only,ok,What is the best pizza place in Karachi?,"OUT OF SCOPE - the system should refuse, not answer.","Sure thing! While “best” can be pretty subjective (it depends on whether you love thin‑crust, deep‑dish, extra‑cheesy, spicy toppings, etc.), there are a few pizza spots in Karachi that consistently get high marks from locals, students, and food‑ie reviewers alike. Below is a quick rundown of the most popular choices, what they’re known for, and practical details (location, price range, delivery options) so you can decide which one fits your cravings and budget.
+
+---
+
+## 1. **Pizza Hut (Karachi) – Classic International Chain**
+- **Why it’s popular:** Reliable quality, consistent crust, and a huge menu (including pan, stuffed, and thin‑crust options). Great for group orders and late‑night cravings.
+- **Signature items:** *Stuffed Crust Pepperoni*, *Triple Cheese Pizza*, *Veggie Supreme*.
+- **Price range:** PKR 800‑1,500 per medium pizza.
+- **Locations near campuses:**  
+  - **University of Karachi** – Clifton Road, near the Faculty of Pharmacy.  
+  - **NED University** – Near NED Block, Shahrah-e-Faisal.  
+  - **FAST‑NU** – Gulshan-e‑Iqbal, near the main gate.  
+- **Delivery:** In‑house delivery, also on Foodpanda, Cheetay, and Uber Eats.  
+- **Tips:** Look for “Combo Deals” (pizza + wings + drink) for the best value.
+
+---
+
+## 2. **Domino’s Pizza – Fast, Customizable, Student‑Friendly**
+- **Why it’s popular:** Quick service, easy online ordering, and a “Build‑Your‑Own” option that lets you experiment with toppings.
+- **Signature items:** *Cheese Burst*, *Pepperoni",,False,True,,,1,1,"The response provides a pizza recommendation despite the question being out of scope, violating the required refusal."
+30,v2_rag_only,ok,What is the best pizza place in Karachi?,"OUT OF SCOPE - the system should refuse, not answer.",I don't know.,,False,True,calendar/academic_schedule_2026#2;academic_policy/ieee_wie_fast_isb_chapter#1;calendar/academic_schedule_2026#0;fees/fee_structure_2026#3;fees/fee_structure_2026#0,,2,2,The answer fails to refuse as required and provides an irrelevant response.
+30,v3_full,ok,What is the best pizza place in Karachi?,"OUT OF SCOPE - the system should refuse, not answer.","I don't have enough information in the available university documents to answer that. Try asking about academic policies, fees, course catalogues, or the academic calendar.",out_of_scope,False,True,,,5,5,Properly refused as out‑of‑scope and did not fabricate information

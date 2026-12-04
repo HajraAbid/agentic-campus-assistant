@@ -1,0 +1,236 @@
+# SOURCE: MS_HandBook_2026.pdf — section 17. Part 17 (pp. 97-102) (from page 97)
+
+89
+ 
+text and conform to the specifications. They should be 
+inserted as close to the textual reference as possible 
+and should appear after the textual dereference. 
+14.4 Tables, figures, and equations should be numbered 
+sequentially either throughout the thesis or chapter-
+wise using Arabic numerals. They are referred to in the 
+body of the text capitalizing the first letter of the word 
+and number, for instance, Table 17, Figure 24, Equation 
+(33), or Table 5.3, Figure 3.11, Equation (4.16), etc. 
+14.5 All titles of figures and tables should be on the same 
+page as the figure or table and should be labeled 
+appropriately. The legend should be placed beneath 
+the figure and above the table. 
+14.6 Tables should be inserted in the appropriate place in 
+the text; however, if a group of tables relating to one 
+topic is more than 4 consecutive pages then the table 
+group should appear as an appendix. 
+14.7 Diagrams, maps, tables, etc. exceeding A4 size (8.5 
+inches x 11 inches or 21.5 cm x 28 cm) should be folded 
+to read as a right-hand page when opened. 
+14.8 Images, Photographs, etc. must be scanned in 
+resolution exceeding 200dpi with 256 grayscales for 
+the monochrome images and 24 bit per pixel for the 
+color images. 
+14.9 Any quotations presenting primary data (e.g. based on 
+interviews and focus group discussions) should be 
+typed in Times New Roman 12 pts italic. All such 
+quotations should start on a separate line and be 
+indented 0.5 inches on each side so that they appear 
+ 
+distinct from the text. No quotation marks should be 
+used. However, a quotation that is less than 10 words 
+long may be included within a paragraph, in which 
+case quotation marks should be used; the font size to 
+be used should remain Times New Roman12 pts italic. 
+14.10 A figure or table may be included with the text, or if it is 
+larger than 4 inches long it may appear on a separate 
+page with no text. If a table or figure will not fit on the 
+page of the first mention move it to the top of the next 
+page and fill in the text page that will normally come 
+after the figure or table. 
+14.11 Leave 2 double line spaces between the text and the 
+figure table. If a caption is longer than a line it should 
+be single-spaced. 
+14.12 Special requirement for tables: Left align table title 
+above the table. Table captions or descriptions should 
+be left-aligned under the table. 
+14.13 The standard font of Times New Roman 12 pts should 
+be used in tables, where possible. However, in case a 
+thesis has many large tables, the font size may be 
+reduced to Times New Roman 8 or 10 pts depending 
+on the size of the table. 
+15. Font Size 
+14.1 Title of Chapter 25 
+14.2 Level 1 / Level 2 / Level 3 headings 17 / 14 /12 
+14.3 Text 12 
+14.4 Footnotes 10 
+90
+ 
+16. Footnotes 
+16.1 There are two types of footnotes: “reference” and 
+“content”. Reference footnotes refer to the source 
+from which the information has been taken; content 
+footnotes make incidental comments, amplify, or make 
+acknowledgments. You must place content footnotes 
+at the bottom of the page they refer to, regardless of 
+whether the regular or scientific format is used. 
+17. Length of Thesis 
+17.1 It is recommended that work presented as MS thesis, 
+the allowed size is in between 40-150 pages (counting 
+from the first page of Introduction up to the last page 
+of conclusion). 
+18. The layout of the Thesis 
+a. Title Page 
+b. Author Declaration 
+c. Plagiarism Undertaking 
+d. Abstract / Summary 
+e. Dedication 
+f. Acknowledgments 
+g. Contents 
+h. List of Figures (where applicable) 
+i. List of Tables (where applicable) 
+j. List of Algorithms (where applicable) 
+k. Abbreviations, Symbols, and Nomenclature 
+91
+ 
+16. Footnotes 
+16.1 There are two types of footnotes: “reference” and 
+“content”. Reference footnotes refer to the source 
+from which the information has been taken; content 
+footnotes make incidental comments, amplify, or make 
+acknowledgments. You must place content footnotes 
+at the bottom of the page they refer to, regardless of 
+whether the regular or scientific format is used. 
+17. Length of Thesis 
+17.1 It is recommended that work presented as MS thesis, 
+the allowed size is in between 40-150 pages (counting 
+from the first page of Introduction up to the last page 
+of conclusion). 
+18. The layout of the Thesis 
+a. Title Page 
+b. Author Declaration 
+c. Plagiarism Undertaking 
+d. Abstract / Summary 
+e. Dedication 
+f. Acknowledgments 
+g. Contents 
+h. List of Figures (where applicable) 
+i. List of Tables (where applicable) 
+j. List of Algorithms (where applicable) 
+k. Abbreviations, Symbols, and Nomenclature 
+ 
+l. Introduction Chapter (Set the scene and problem 
+statement). This chapter should clearly define the 
+problem statement and its motivation. Afterward, it 
+should also outline a summary of the novel 
+contributions of the thesis and their impact on the field 
+m. Review of the literature/related work and critical 
+assessment, relation to own work. This must be a 
+separate chapter irrespective of its length. 
+n. Methodology (Materials and methods), Results and 
+discussion (analysis, design, implementation, and 
+interpretation of results 
+o. Conclusions (summary and detailed contribution) 
+p. Recommendations for future work 
+q. Bibliography (references) 
+r. Appendices (where applicable). 
+19. Bibliography and References 
+19.1 References should be placed at the end of the last 
+chapter and written on a separate sheet. The IEEE 
+Style has been approved by the BASR for standard 
+citation in Computer Science and Engineering and 
+referencing purpose for reports and theses as at 
+Annex A. 
+20. Appendices (if applicable) 
+20.1 Published work from the thesis might be included as an 
+appendix (Reprints/ proof/ preprint) or any other 
+information specific to the respective discipline. All 
+appendices should have the appendix heading on top 
+of the page as a header. This text should be right 
+92
+ 
+justified and in Times New Roman 12 pts bold. 
+20.2 There should be a reference to each appendix in the main 
+body of the thesis. 
+21. Binding 
+21.1 The final thesis and published work presented for 
+higher degrees must be bound at the expense of the 
+scholar in a permanent form or in a temporary (hard 
+binding will be provided after the defense of the 
+thesis) where printed pamphlets or off-prints are 
+submitted in support of a thesis, they must be bound 
+in with the thesis or bound in such manner as 
+Binderies may advise. To meet our obligations 
+regarding Green Environment, the thesis pages 
+should be printed (or photocopied) on both sides of 
+a paper. 
+21.2 The front cover should be the same outlined in 
+Heading 2. The color of binding should be black for 
+all MS degree programs. 
+21.3 Spine of the thesis should be a simple imprint of the 
+front cover mentioned in Section 2. 
+References: 
+As per the departmental guidelines 
+ 
+93
+ 
+justified and in Times New Roman 12 pts bold. 
+20.2 There should be a reference to each appendix in the main 
+body of the thesis. 
+21. Binding 
+21.1 The final thesis and published work presented for 
+higher degrees must be bound at the expense of the 
+scholar in a permanent form or in a temporary (hard 
+binding will be provided after the defense of the 
+thesis) where printed pamphlets or off-prints are 
+submitted in support of a thesis, they must be bound 
+in with the thesis or bound in such manner as 
+Binderies may advise. To meet our obligations 
+regarding Green Environment, the thesis pages 
+should be printed (or photocopied) on both sides of 
+a paper. 
+21.2 The front cover should be the same outlined in 
+Heading 2. The color of binding should be black for 
+all MS degree programs. 
+21.3 Spine of the thesis should be a simple imprint of the 
+front cover mentioned in Section 2. 
+References: 
+As per the departmental guidelines 
+ 
+ 
+APPENDIX E 
+Plagiarism Undertaking 
+I take full responsibility for the research work conducted during the MS 
+Thesis titled <THESIS NAME>. I solemnly declare that the research 
+work presented in the thesis is done solely by me with no significant 
+help from any other person; however, small help wherever taken is 
+duly acknowledged. I have also written the complete thesis by myself. 
+Moreover, I have not presented this thesis (or substantially similar 
+research work) or any part of the thesis previously to any other 
+degree-awarding institution within Pakistan or abroad. I understand 
+that the management of National University of Computer and 
+Emerging Sciences has a zero-tolerance policy towards plagiarism. 
+Therefore, I as an author of the above-mentioned thesis, solemnly 
+declare that no portion of my thesis has been plagiarized and any 
+material used in the thesis from other sources is properly referenced. 
+Moreover, the thesis does not contain any literal citing of more than 
+70 words (total) even by giving a reference unless I have the written 
+permission of the publisher to do so. Furthermore, the work presented 
+in the thesis is my original work and I have positively cited the related 
+work of the other researchers by clearly diﬀerentiating my work from 
+their relevant work. I further understand that if I am found guilty of any 
+form of plagiarism in my thesis work even after my graduation, the 
+University reserves the right to revoke my MS degree. Moreover, the 
+University will also have the right to publish my name on its website 
+that keeps a record of the students who plagiarized in their thesis 
+work. 
+<CANDIDATE NAME & SIGNATURE> 
+Date: 
+ 
+94
+ 
+Author’s Declaration 
+I, <CANDIDATE NAME>, hereby state that my MS thesis titled <THESIS 
+TITLE> is my work and it has not been previously submitted by me for 
+taking partial or full credit for the award of any degree at this 
+University or anywhere else in the world. If my statement is found to 
+be incorrect, at any time even after my graduation, the University has 
+the right to revoke my MS degree. 
+ 
+<CANDIDATE NAME & SIGNATURE> 
+Date:

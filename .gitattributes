@@ -1,0 +1,8 @@
+# Normalise line endings in the repository; check out CRLF on Windows.
+* text=auto
+
+# Keep binaries untranslated.
+*.png binary
+*.docx binary
+*.index binary
+*.pdf binary

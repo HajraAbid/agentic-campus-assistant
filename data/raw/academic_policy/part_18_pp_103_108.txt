@@ -1,0 +1,72 @@
+# SOURCE: MS_HandBook_2026.pdf — section 18. Part 18 (pp. 103-108) (from page 103)
+
+95
+ 
+Author’s Declaration 
+I, <CANDIDATE NAME>, hereby state that my MS thesis titled <THESIS 
+TITLE> is my work and it has not been previously submitted by me for 
+taking partial or full credit for the award of any degree at this 
+University or anywhere else in the world. If my statement is found to 
+be incorrect, at any time even after my graduation, the University has 
+the right to revoke my MS degree. 
+ 
+<CANDIDATE NAME & SIGNATURE> 
+Date: 
+ 
+Certificate of Approval 
+ 
+ 
+It is certified that the research work presented in this thesis, entitled “ 
+<<Title>> ” was conducted by <<Student>> under the supervision of 
+<<Supervisor>> 
+No part of this thesis has been submitted anywhere else for any other 
+degree. 
+This project is submitted to the department of <name> in partial 
+fulfillment of the requirements for the degree of Master of Science in 
+“<<program>>” 
+at the National University of Computer and Emerging Sciences 
+Islamabad, PAKISTAN <<Campus>> 
+<<Date>> 
+Candidate Name: Signature: ______________________ 
+Examination Committee: 
+ 
+a) Name: <<External>> 
+ Signature: ______________________ 
+Designation, University, 
+
+96
+ 
+b) Name: <<Internal>> 
+ Signature: ______________________ 
+Designation, University 
+Supervisor: 
+c) Name: <<Supervisor>> Signature: 
+______________________ 
+Designation 
+ ________________________________________________________________ 
+HoD/HoS, National University of Computer and Emerging Sciences, 
+<<Campus Name>> 
+ 
+97
+ 
+b) Name: <<Internal>> 
+ Signature: ______________________ 
+Designation, University 
+Supervisor: 
+c) Name: <<Supervisor>> Signature: 
+______________________ 
+Designation 
+ ________________________________________________________________ 
+HoD/HoS, National University of Computer and Emerging Sciences, 
+<<Campus Name>> 
+ 
+ 
+Plagiarism 
+Plagiarism in thesis and project document is not allowed. It is the 
+responsibility of the student to ensure that the thesis/project report 
+adheres to the University guidelines as specified by the Higher 
+Education Commission. HEC has placed an upper limit of 19% 
+similarity index on thesis/project reports. All student reports should 
+have similarity index less than the limit allowed by HEC. 
+ 
+98

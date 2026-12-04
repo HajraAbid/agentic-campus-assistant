@@ -1,0 +1,206 @@
+# SOURCE: MS_HandBook_2026.pdf — section 15. Part 15 (pp. 85-90) (from page 85)
+
+77
+ 
+Sample Comments and Responses 
+Comment No. 01: 
+In the subsection System architecture of FusionCL, you have 
+described the global architecture in few paragraphs. I suggest 
+including an algorithm rather than a discussion to describe the 
+solution formally. 
+Response No. 01: 
+We agree with this very useful suggestion of the examiners that will 
+enhance the quality of the thesis. In the revised thesis report, we 
+have now described the solution formally. In this regard, a new 
+section named Kernel Fusion Algorithm has been added (Section 
+3.4, Page 23) in the revised thesis report. 
+Comment No. 02: 
+ 
+ 
+ 
+ 
+ 
+Response No. 02: 
+We agree with the examiners’ observation that machine learning 
+algorithms are time-consuming. We have now included the training 
+and testing time-related data of the employed machine learning 
+algorithms in Section 5.2 of the revised thesis report (see Table 3, 
+ 
+ 
+ 
+<Campus> 
+<Department Name> 
+Thesis/ Project - II Defense (Final) - Evaluation Form 
+ 
+Roll No: ______________Student’s Name: ____________________________________________ 
+Title: ______________________________________________________________________________ 
+_________________________________________________________________________________________ 
+ Defense Date: ____________________ 
+ 
+ 
+ 
+Accepted with No or 
+Minor Modifications 
+Accepted with Major 
+Modifications 
+Marks Awarded: 
+78
+ 
+Suggestions/ Modifications and Comments 
+ 
+________________________________________________________________________________ 
+ 
+ 
+_________________________ _______________________________ ____________________ 
+Examiner Organization Signature 
+ 
+ 
+A+ 90 - 100 
+A 86 - 89 
+A- 82 - 85 
+B+ 78 - 81 
+B 74 - 77 
+B- 70 - 73 
+C+ 66 - 69 
+C 62 - 65 
+F < = 61 
+Examiner Supervisor 
+79
+ 
+Suggestions/ Modifications and Comments 
+ 
+________________________________________________________________________________ 
+ 
+ 
+_________________________ _______________________________ ____________________ 
+Examiner Organization Signature 
+ 
+ 
+A+ 90 - 100 
+A 86 - 89 
+A- 82 - 85 
+B+ 78 - 81 
+B 74 - 77 
+B- 70 - 73 
+C+ 66 - 69 
+C 62 - 65 
+F < = 61 
+Examiner Supervisor 
+ 
+APPENDIX D 
+<Campus> 
+<Department Name> 
+Thesis/ Project 1 - Report Contents 
+The Thesis/ Project 1 report consists of the following contents: 
+Abstract 
+1. Introduction & Motivation 
+2. Literature Review 
+2.1 Extensive related work 
+2.2 Research Gap 
+2.2 Problem Statement 
+2.3 Research Objectives / Research Questions/ Project Objectives 
+A table summarizing the research gaps and related work 
+3. Proposed Approach / Solution / Research Methodology 
+3.1 System Architecture/ Flowchart, etc. 
+3.2 Proposed Methodology 
+3.3 Proposed Evaluation Metrics 
+4. Timeline and Goals for the next semester 
+5. References 
+80
+ 
+<Campus> 
+<Department Name> 
+Thesis/ Project 2- Report Contents 
+Project 2 
+The Project 2 report can differ based on the nature of the 
+project. However, all project 2 reports are suggested to contain 
+the following headings: 
+I. Abstract (Key idea) 
+II. Introduction (Description, motivation, benefits of the project?) 
+III. Background and related work (Brief description of similar 
+projects) 
+IV. Methodology 
+i Methodology Diagram and Process Diagram 
+ii Tools and platform used and their relevant to the 
+project. 
+iii Project Management Plan and Process Model 
+iv Development process should be documented in the 
+following chapters: 
+a. Requirements Specifications 
+b. Design Description 
+c. Test Documentation 
+V. Application 
+i Important screen shots with brief explanation 
+81
+ 
+<Campus> 
+<Department Name> 
+Thesis/ Project 2- Report Contents 
+Project 2 
+The Project 2 report can differ based on the nature of the 
+project. However, all project 2 reports are suggested to contain 
+the following headings: 
+I. Abstract (Key idea) 
+II. Introduction (Description, motivation, benefits of the project?) 
+III. Background and related work (Brief description of similar 
+projects) 
+IV. Methodology 
+i Methodology Diagram and Process Diagram 
+ii Tools and platform used and their relevant to the 
+project. 
+iii Project Management Plan and Process Model 
+iv Development process should be documented in the 
+following chapters: 
+a. Requirements Specifications 
+b. Design Description 
+c. Test Documentation 
+V. Application 
+i Important screen shots with brief explanation 
+ 
+ii Key algorithms/techniques/outcomes (e.g. code + 
+explanations) 
+iii Evaluation (Results/feedback/surveys etc.) 
+VI. Conclusion and Future Work 
+VII. Bibliography (References) 
+VIII. Appendices 
+The format for MS thesis is suggested to be as follows: 
+i Abstract 
+ii Introduction 
+iii Literature Review and Research Gap 
+iv Research Methodology* (* optional) 
+v Proposed Work 
+vi Results and Discussion* (*can include evaluation, 
+validation, and implementation details) 
+vii Conclusions & Future work (short summary and 
+detailed contribution) 
+viii Bibliography (references) 
+ix Appendices 
+ 
+ 
+82
+ 
+All MS Theses/Projects should comply 
+with the following guidelines 
+1. Preparation of Manuscript and Copies 
+1.1 The thesis needs to be prepared using a standard text 
+processing software and must be printed in black text 
+(color for images, if necessary) using a laser printer. 
+The standard font shall be Times New Roman 12 pts 
+with 1 line spacing. 
+1.2 The thesis must be printed or photocopied on both 
+sides of a white paper to meet our Green Environment 
+obligations. All copies of thesis pages must be clear, 
+sharp, and even, with uniform size and uniformly 
+spaced characters, lines, and margins on every page. 
+1.3 The thesis should be free from typographical errors. 
+1.4 Three copies of the good quality paper (minimum 70 
+gm) are submitted. 
+2. The title page shall contain the following details: 
+2.1 The full title of thesis in 24 pt font size properly 
+centered. 
+2.2 Full name of the candidate in 21 pt font size properly 
+centered. 
+2.3 Name of degree in 21 pt font size properly centered. 
+2.4 “A thesis submitted in partial fulfillment of the 
+requirements for the degree of Master of Science 
+([Program name e.g., Computer Science]) at the

@@ -1,0 +1,11 @@
+id,verdict,human_score,reference_sound,judge_before,note
+1,pass,5,no,2,"All twelve grade-point values match Rule 2.3. The reference captured the grade-interpretation list instead of the grade-point table."
+3,pass,5,no,1,"All five refund tiers match the fee-structure refund table. The reference omitted the table rows entirely."
+5,pass,5,no,2,"Financial-aid application, merit-scholarship and study-loan terms all match Section II. The reference captured only the Punjab Honhaar blurb."
+6,pass,5,no,2,"MSRC handling, degree revocation and the public list of plagiarists match Section 11 and the plagiarism undertaking. The reference captured the definition and Turnitin sentence instead of the penalty clause."
+8,pass,5,yes,5,"Threshold, warning trigger and three-semester closure match Rules 5.4 to 5.6."
+9,pass,4,yes,4,"Withdrawal rules 4.22 to 4.26 are all correct; the answer omits the course-drop rules 4.19 to 4.21 that the question also asked about."
+12,pass,5,no,2,"All thirteen summarised rules match Section VII. The reference captured only Rule 13."
+13,pass,5,no,1,"Rules 1.21 to 1.25 and 3.7 are all correct. The reference and the gold identifier were both taken from the master's handbook, not the undergraduate rules."
+15,pass,4,yes,4,"Grounded in Section 10; the answer omits the acceptable and prohibited use examples."
+17,pass,5,no,2,"Merit, intake, concurrent-degree, transfer and readmission rules match Section 3. The reference was a truncated snippet."

@@ -1,0 +1,12 @@
+# Minimum versions, not exact pins — a broken pin costs more than it saves in 3 days.
+# After a successful install on Friday, lock it with:
+#   pip freeze > requirements.lock.txt
+langgraph>=0.2.40
+langchain-core>=0.3.0
+groq>=0.11.0
+python-dotenv>=1.0.0
+sentence-transformers>=3.0.0
+faiss-cpu>=1.8.0
+pypdf>=4.3.0
+numpy>=1.26
+matplotlib>=3.8

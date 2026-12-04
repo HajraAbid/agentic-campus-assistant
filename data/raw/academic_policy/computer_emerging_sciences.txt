@@ -1,0 +1,266 @@
+# SOURCE: MS_HandBook_2026.pdf — section 16. Computer & Emerging Sciences” (from page 91)
+
+83
+ 
+All MS Theses/Projects should comply 
+with the following guidelines 
+1. Preparation of Manuscript and Copies 
+1.1 The thesis needs to be prepared using a standard text 
+processing software and must be printed in black text 
+(color for images, if necessary) using a laser printer. 
+The standard font shall be Times New Roman 12 pts 
+with 1 line spacing. 
+1.2 The thesis must be printed or photocopied on both 
+sides of a white paper to meet our Green Environment 
+obligations. All copies of thesis pages must be clear, 
+sharp, and even, with uniform size and uniformly 
+spaced characters, lines, and margins on every page. 
+1.3 The thesis should be free from typographical errors. 
+1.4 Three copies of the good quality paper (minimum 70 
+gm) are submitted. 
+2. The title page shall contain the following details: 
+2.1 The full title of thesis in 24 pt font size properly 
+centered. 
+2.2 Full name of the candidate in 21 pt font size properly 
+centered. 
+2.3 Name of degree in 21 pt font size properly centered. 
+2.4 “A thesis submitted in partial fulfillment of the 
+requirements for the degree of Master of Science 
+([Program name e.g., Computer Science]) at the 
+ 
+2.5 A replica of the University Monogram. 
+2.6 Name of the Department in 17 pt font size properly 
+centered. 
+2.7 Name of the University in 17 pt font size properly 
+centered. 
+2.8 Year of submission in 17 pt font size properly centered. 
+3. The front page of hard binding shall contain the following details: 
+3.1 Full title of thesis in 24 pt font size properly centered. 
+3.2 Full name of the candidate in 21 pt font size properly 
+centered. 
+3.3 Name of degree in 21 pt font size properly centered. 
+3.4 “A thesis submitted in partial fulfillment of the 
+requirements for the degree of Master of Science 
+([Program Name]) at the National University of 
+Computer & Emerging Sciences” 
+3.5 A replica of the University Monogram. 
+3.6 Name of the Department in 17 pt font size properly 
+centered. 
+3.7 Name of the University in 17 pt font size properly 
+centered. 
+3.8 Year of submission in 17 pt font size properly centered. 
+4. Plagiarism Undertaking 
+4.1 Undertaking by the student to indicate that this is 
+his/her own work and he/she has not plagiarized it. 
+The template of this page is attached at the end of this 
+appendix. 
+84
+ 
+5. Author’s Declaration 
+5.1 Declaration by the student to indicate that this is 
+his/her own work and he/she has not presented it for 
+any other degree in any part of the world. The 
+template of this page is attached at the end of this 
+appendix. 
+6. Certificate of Approval 
+6.1 Approval of the examination committee. The template 
+of this page is attached at the end of this appendix. 
+7. Abstract 
+7.1 An abstract of 500 words (maximum) shall highlight the 
+important features of the thesis. It is to be a brief 
+description of a scholar’s work and should be 
+organized in the following order (without the explicit 
+use of these headings): 
+I. Statement of the Problem 
+II. Procedure and/or Methods 
+III. Results 
+IV. Conclusions 
+8. Acknowledgments [Optional] 
+8.1 The acknowledgments should not be more than one 
+page. 
+9. Contents 
+9.1 The contents shall follow the Abstract or Dedication or 
+Acknowledgment whichever is the last one. It shall 
+enlist the chapter number, titles of the chapters, 
+section, and sub-section using decimal notation, as in 
+85
+ 
+5. Author’s Declaration 
+5.1 Declaration by the student to indicate that this is 
+his/her own work and he/she has not presented it for 
+any other degree in any part of the world. The 
+template of this page is attached at the end of this 
+appendix. 
+6. Certificate of Approval 
+6.1 Approval of the examination committee. The template 
+of this page is attached at the end of this appendix. 
+7. Abstract 
+7.1 An abstract of 500 words (maximum) shall highlight the 
+important features of the thesis. It is to be a brief 
+description of a scholar’s work and should be 
+organized in the following order (without the explicit 
+use of these headings): 
+I. Statement of the Problem 
+II. Procedure and/or Methods 
+III. Results 
+IV. Conclusions 
+8. Acknowledgments [Optional] 
+8.1 The acknowledgments should not be more than one 
+page. 
+9. Contents 
+9.1 The contents shall follow the Abstract or Dedication or 
+Acknowledgment whichever is the last one. It shall 
+enlist the chapter number, titles of the chapters, 
+section, and sub-section using decimal notation, as in 
+ 
+the text, with corresponding page number against 
+them, placed to the right. 
+9.2 After the Contents, List of Figures (if applicable) should 
+start on a separate page. 
+9.3 After the list of Figures, List of Tables (if applicable) 
+should start on a separate page. 
+9.4 After the list of Tables, List of Algorithms (if applicable) 
+should start on a separate page. 
+10. Abbreviation Notation and Nomenclature 
+10.1 A complete list of all abbreviations, notations, and 
+nomenclature including Greek alphabets with 
+subscripts and superscripts shall be provided after the 
+list of algorithms. (As far as possible, generally 
+accepted symbols and notation should be used.) 
+11. Size of Paper and Margins 
+11.1 A4 size white paper of 70 gm or more (height 297 mm, 
+width 210 mm) be used, no restriction is placed on 
+drawings and maps. 
+11.2 The top and bottom margins should be 25 mm, 
+whereas the left margin should be 35 mm for odd page 
+numbers and 25 mm for even page numbers; similarly, 
+the right margin should be 35 mm for even page 
+numbers and 25 mm for odd page numbers (Additional 
+margin of 10 mm is to cater for gutter margin that may 
+be utilized for binding.) for both textual and non-textual 
+(e.g., figures, tables) pages. 
+11.3 Content should not extend beyond the bottom margin 
+except for completing a footnote, last line of 
+86
+ 
+chapter/subdivision, or figure/table caption. 
+11.4 A sub-head at the bottom of the page should have at 
+least two full lines of content below it. If the sub-head is 
+too short to allow this, it should begin on the next page. 
+11.5 All tables and figures should conform to the same 
+requirements as text. Color may be used for figures. 
+If tables and figures are large, they may be reduced to the standard 
+size (provided the reduced area is not less than 50% of the original) 
+and /or folded just once to flush with the thesis margin (if the page 
+size does not exceed 250x360 mm). 
+12. Pagination 
+12.1 Beginning with the first page of the text in the thesis 
+(Chapter 1), all pages should be numbered 
+consecutively and consistently in Arabic numerals 
+through the appendices. The subsequent chapters 
+shall begin on a fresh page and page numbers, at the 
+first page, shall be printed at the bottom center. 
+12.2 Page numbers prior to Chapter 1 should be in lower 
+case Roman numerals. The page numbers should be 
+displayed from table of contents onwards. All the 
+pages prior to starting page of the table of contents 
+have to be counted in numbering; however, the page 
+number should not be displayed on them. The title 
+page should not to be included in the counting of 
+pages. 
+12.3 All page numbers should be placed without 
+punctuation at the bottom center. Page numbers 
+should also use Times New Roman 12 pts. 
+12.4 All pages – except the first page of the chapter – may 
+87
+ 
+chapter/subdivision, or figure/table caption. 
+11.4 A sub-head at the bottom of the page should have at 
+least two full lines of content below it. If the sub-head is 
+too short to allow this, it should begin on the next page. 
+11.5 All tables and figures should conform to the same 
+requirements as text. Color may be used for figures. 
+If tables and figures are large, they may be reduced to the standard 
+size (provided the reduced area is not less than 50% of the original) 
+and /or folded just once to flush with the thesis margin (if the page 
+size does not exceed 250x360 mm). 
+12. Pagination 
+12.1 Beginning with the first page of the text in the thesis 
+(Chapter 1), all pages should be numbered 
+consecutively and consistently in Arabic numerals 
+through the appendices. The subsequent chapters 
+shall begin on a fresh page and page numbers, at the 
+first page, shall be printed at the bottom center. 
+12.2 Page numbers prior to Chapter 1 should be in lower 
+case Roman numerals. The page numbers should be 
+displayed from table of contents onwards. All the 
+pages prior to starting page of the table of contents 
+have to be counted in numbering; however, the page 
+number should not be displayed on them. The title 
+page should not to be included in the counting of 
+pages. 
+12.3 All page numbers should be placed without 
+punctuation at the bottom center. Page numbers 
+should also use Times New Roman 12 pts. 
+12.4 All pages – except the first page of the chapter – may 
+ 
+have the section headings on the top right of the odd 
+page and the chapter title on the top left corner of the 
+even page as a header. The header should be 
+underlined. The text in the heading should be in Times 
+New Roman 10 pts. These features are optional and 
+may be omitted. 
+13. Chapter Format 
+13.1 Each chapter shall begin on a fresh page with an 
+additional top margin of about 65 mm. Chapter 
+number and title shall be left-justified with 25 pt font 
+size for chapter title and 17 pt. for chapter number in 
+title face by making the first letter capital of every word 
+other than prepositions. A vertical gap of about 1 line 
+(at 25 pt font size) shall be left between the chapter 
+and chapter title lines and 2 lines between the chapter 
+title line and the first paragraph. The chapter should 
+start with an Introduction Section except for the first 
+chapter (Introduction) and end with a “Summary” 
+Section that should summarize the contributions of the 
+chapter. 
+14. Tables, Figures, Equations, and Quotations 
+14.1 A table generally refers to numerical data or textual 
+information presented in a column format. 
+14.2 All graphs, charts, line drawings, maps, photographs, or 
+other graphical representations are considered as 
+figures. 
+14.3 All tables (tabulated data) and figures (charts, graphs, 
+maps, images, diagrams, etc.) should be prepared, 
+wherever possible, on the same paper used to type the 
+88
+ 
+text and conform to the specifications. They should be 
+inserted as close to the textual reference as possible 
+and should appear after the textual dereference. 
+14.4 Tables, figures, and equations should be numbered 
+sequentially either throughout the thesis or chapter-
+wise using Arabic numerals. They are referred to in the 
+body of the text capitalizing the first letter of the word 
+and number, for instance, Table 17, Figure 24, Equation 
+(33), or Table 5.3, Figure 3.11, Equation (4.16), etc. 
+14.5 All titles of figures and tables should be on the same 
+page as the figure or table and should be labeled 
+appropriately. The legend should be placed beneath 
+the figure and above the table. 
+14.6 Tables should be inserted in the appropriate place in 
+the text; however, if a group of tables relating to one 
+topic is more than 4 consecutive pages then the table 
+group should appear as an appendix. 
+14.7 Diagrams, maps, tables, etc. exceeding A4 size (8.5 
+inches x 11 inches or 21.5 cm x 28 cm) should be folded 
+to read as a right-hand page when opened. 
+14.8 Images, Photographs, etc. must be scanned in 
+resolution exceeding 200dpi with 256 grayscales for 
+the monochrome images and 24 bit per pixel for the 
+color images. 
+14.9 Any quotations presenting primary data (e.g. based on 
+interviews and focus group discussions) should be 
+typed in Times New Roman 12 pts italic. All such 
+quotations should start on a separate line and be 
+indented 0.5 inches on each side so that they appear
