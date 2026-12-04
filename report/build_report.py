@@ -443,6 +443,10 @@ def build() -> None:
          "benchmark spanning documentary, computational and out-of-scope queries; and (iv) a "
          "three-way comparison of language-model-only, retrieval-only and full agentic "
          "configurations.")
+    para(doc,
+         "The complete implementation, the extracted corpus and index, the evaluation harness "
+         "and the scripts that build this report are publicly available at "
+         "https://github.com/HajraAbid/agentic-campus-assistant.")
 
     heading(doc, "II. Related Work")
     para(doc,
