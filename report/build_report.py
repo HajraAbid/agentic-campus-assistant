@@ -372,14 +372,24 @@ def build() -> None:
     r = a.add_run(" · ".join(f"{name} ({roll})" for name, roll in MEMBERS))
     r.font.size = Pt(11)
 
+    # Two centred lines as two paragraphs rather than one paragraph with a line
+    # break: a <w:br/> survives in Word but is dropped by some converters and
+    # text extractors, which run the two lines together. The spacing of the two
+    # paragraphs adds up to the single paragraph it replaces, so page 1 does not
+    # move.
     d = doc.add_paragraph()
     d.alignment = WD_ALIGN_PARAGRAPH.CENTER
+    d.paragraph_format.space_after = Pt(0)
     r = d.add_run("Group 1 — MSDS Natural Language Processing, Fall 2026")
-    r.add_break()
-    r2 = d.add_run("National University of Computer and Emerging Sciences")
-    for run in (r, r2):
-        run.font.size = Pt(9)
-        run.italic = True
+    r.font.size = Pt(9)
+    r.italic = True
+
+    d = doc.add_paragraph()
+    d.alignment = WD_ALIGN_PARAGRAPH.CENTER
+    r = d.add_run("Department of Data Science, National University of Computer and "
+                  "Emerging Sciences (FAST-NUCES), Lahore")
+    r.font.size = Pt(9)
+    r.italic = True
 
     # ---- abstract ----
     heading(doc, "Abstract")
