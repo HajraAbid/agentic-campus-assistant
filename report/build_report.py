@@ -878,36 +878,40 @@ def build() -> None:
 
     heading(doc, "Contribution Statements")
     para(doc,
-         "Each member states below what they did. Every claim names a file or a section that "
-         "can be opened and checked against the submission.")
+         "Each member wrote their own statement below. Every file and section named in them "
+         "is part of the submission and can be checked against it.")
     contrib = {
         "Hajra Abid": (
-            "I coordinated the project and integrated the four components into one running "
-            "system. I built the LangGraph state graph in graph.py, including the conditional "
-            "edges and the two-retry bound that no prompt can override, produced the "
-            "architecture figure, and assembled this report and the submission. Sections I, "
-            "III-A, VII and VIII are mine."),
+            "I ran the project and joined the four parts into one system that works end to "
+            "end. Most of my own work is in graph.py: the LangGraph state graph, the "
+            "conditional edges that decide where a question goes next, and the retry counter, "
+            "which is fixed at two and lives in the graph rather than in a prompt. I drew the "
+            "architecture figure and went through the other members' code against the report "
+            "before submission, and Sections I, III-A, VII and VIII are mine."),
         "Laiba Azeem": (
-            "I built the knowledge base. I collected and cleaned the 41 documents from the "
-            "university's own publications, split each PDF at its section boundaries, chunked "
-            "and embedded the text with an open-source sentence transformer, and built the "
-            "FAISS index. I wrote the retrieval agent, its query-rewrite step and the recall@k "
-            "harness, and Section IV is mine."),
+            "I built the corpus and the index behind it. I collected 41 documents from the "
+            "university's own publications, cleaned the extracted text, and cut each one at "
+            "its section boundaries before chunking. The chunks were embedded with "
+            "all-MiniLM-L6-v2 and put into a flat FAISS index. I wrote the retrieval agent "
+            "with its query-rewrite step, and the recall@k harness. Section IV is mine."),
         "Ayesha Kanwal": (
-            "I wrote the router and the deterministic tools. The router places each question on "
+            "My part was the router and the calculators. The router sorts each question onto "
             "one of four routes and falls back to documentary search when the model's reply "
-            "cannot be parsed; the GPA, CGPA and date calculators are plain Python, so no "
-            "arithmetic is left to the model. I wrote the tool agent and the unit tests that "
-            "cover both, and Sections III-B and III-D are mine."),
+            "cannot be parsed, since a wrong documentary route only ends in a refusal while a "
+            "wrong tool route loses the number the student asked for. The GPA, CGPA and date "
+            "calculations are plain Python in tools/, so the model never does arithmetic. I "
+            "also wrote the tool agent and the unit tests that cover the router and both "
+            "calculators. Sections III-B and III-D are mine."),
         "Horiya": (
-            "I wrote the generation and verification layer, and designed and ran the "
-            "evaluation that measures it. The answer agent composes only from retrieved "
-            "evidence; the verifier checks each draft against that evidence and sends it back "
-            "for regeneration when a claim is unsupported. I wrote the thirty-question test "
-            "set with its reference answers and gold document labels, the judge and its rubric, "
-            "and the harness for the three systems. I checked ten answers by hand against the "
-            "source PDFs, found seven defective references, and re-judged the affected rows "
-            "once they were repaired. Sections III-E, V and VI and the figures are mine."),
+            "The answer agent and the verifier were my part of the pipeline. The answer is "
+            "composed only from retrieved chunks and tool output, and the verifier reads each "
+            "draft against the same evidence and sends it back for another attempt when a "
+            "claim is not supported. Most of my time went into the evaluation. I wrote the "
+            "thirty questions with their reference answers and gold document labels, the "
+            "judge and its rubric, and the harness that runs the three systems. I then "
+            "checked ten answers by hand against the source PDFs. Seven of those references "
+            "turned out to be defective; I repaired them and re-judged the rows that were "
+            "affected. Sections III-E, V and VI and the figures are mine."),
     }
     roll_of = dict(MEMBERS)
     for name in ("Hajra Abid", "Ayesha Kanwal", "Laiba Azeem", "Horiya"):
